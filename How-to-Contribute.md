@@ -5,7 +5,7 @@ Calva is made from a mix of JavaScript and ClojureScript code and builds with th
 1. `npm install`
 1. Open the project root directory in VS Code (`code .` if you have set up things like a boss)
 1. In VS Code run the build task: *Tasks -> Run Build Task…*. Wait for it to compile Calva and start watching.
-1. Connect Calva: `ctrl+alt+v c` and select the `:calva`build. (Switch of Calvas auto connect feature in Settings for this Workspace).
+1. Connect Calva: `ctrl+alt+v c` and select the `:calva`build. (Switch off Calvas auto connect feature in Settings for this Workspace).
 1. Start the extension in debug mode (the Extension Host): `F5`.
 
 As you change code, `shadow-cljs` will recompile the extension really fast, but you need to restart the Extension Host. (If you know how to get live reload to work, please let us know.)

@@ -32,8 +32,8 @@ Calva uses nrepl for evaluation / communication, and cider-nrepl for added nrepl
 
 Best place, imho, to configure them is in the `~/.lein/profiles.clj` like so:
 
-```
-{:repl {:plugins [[cider/cider-nrepl "0.16.0"]]
+```clojure
+{:repl {:plugins [[cider/cider-nrepl "0.17.0"]]
         :dependencies [[org.clojure/tools.nrepl "0.2.12"]]}
 ```
 
@@ -47,11 +47,11 @@ This depends some on wether the project is powered by **Figwheel** or **shadow-c
 Most ClojureScript projects has this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view, will look like so:
 
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.16.0"]]
-        :dependencies [[org.clojure/tools.nrepl "0.2.12"]
-                       [com.cemerick/piggieback "0.2.2"]
-                       [figwheel-sidecar "0.5.14"]]
-        :repl-options {:nrepl-middleware [cemerick.piggieback/wrap-cljs-repl]}}}
+{:repl {:plugins [[cider/cider-nrepl "0.17.0"]]
+        :dependencies [[org.clojure/tools.nrepl "0.2.13"]
+                       [cider/piggieback "0.3.5"]
+                       [figwheel-sidecar "0.5.16"]]
+        :repl-options {:nrepl-middleware [cider.piggieback/wrap-cljs-repl]}}}
 ```
 
 ##### shadow-cljs

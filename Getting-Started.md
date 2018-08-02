@@ -14,7 +14,7 @@ Calva depends on Cider and nREPL middleware. One place to configure them is in t
 ### Clojure
 ```clojure
 {:repl {:plugins [[cider/cider-nrepl "0.17.0"]]
-        :dependencies [[org.clojure/tools.nrepl "0.2.12"]]}
+        :dependencies [[org.clojure/tools.nrepl "0.2.13"]]}
 ```
 
 ### ClojureScript

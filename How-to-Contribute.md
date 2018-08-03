@@ -9,12 +9,13 @@ The ClojureScript parts are built into a JavaScript library using [`shadow-cljs`
 1. In VS Code run the build task: **Tasks -> Run Build Task…** and choose `Watch CLJS` and wait for it to compile the library and start watching (takes a little while).
 1. Run the build task `Watch TS` and wait for it to compile the Calva extension (goes really quickly).
 1. Start the extension in debug mode (the Extension Host): `F5`.
-1. Connect Calva: `ctrl+alt+v c` and select the `:calva` build. (Switch off Calvas auto connect feature in Settings for this Workspace).
+1. Connect Calva: `ctrl+alt+v c` and select the `:calva` build. (Switch off Calva's auto connect feature in Settings for this Workspace).
 
 _The `Watch CLJS` task starts with cleaning everything so it is important to start the tasks in the the above order and endure the little waiting between them._
 
 As you change CLJS code, `shadow-cljs` will recompile the library really fast. The TypeScript watcher will do the same with TS code. To test the changes you need to restart the Extension Host. (If you know how to get live reload to work, please let me know.)
 
+For the CLJS code you can use the REPL connection to evaluate code inline or send it to the REPL. For TS code there is the debugger to assist.
 
 ## Pull Requests welcome!
 

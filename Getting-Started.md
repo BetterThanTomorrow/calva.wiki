@@ -13,7 +13,7 @@ Calva depends on Cider and nREPL middleware. One place to configure them is in t
 
 ### Clojure
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.17.0"]]
+{:repl {:plugins [[cider/cider-nrepl "0.18.0-SNAPSHOT"]]
         :dependencies [[org.clojure/tools.nrepl "0.2.13"]]}
 ```
 
@@ -24,9 +24,9 @@ Depends on if you are using Figwheel or Shadow-cljs. For shadow-cljs see the [Ca
 For Figwheel, most projects has this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view, will look like so:
 
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.17.0"]]
+{:repl {:plugins [[cider/cider-nrepl "0.18.0-SNAPSHOT"]]
         :dependencies [[org.clojure/tools.nrepl "0.2.13"]
-                       [cider/piggieback "0.3.5"]
+                       [cider/piggieback "0.3.8"]
                        [figwheel-sidecar "0.5.16"]]
         :repl-options {:nrepl-middleware [cider.piggieback/wrap-cljs-repl]}}}
 ```

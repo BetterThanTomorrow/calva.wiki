@@ -34,7 +34,9 @@ For Figwheel, most projects has this setup in the project configuration file. Bu
 ## Starting the REPLs
 You need to start the REPLs outside Calva (usually in a terminal), then connect. If you are using Leiningen, that means something like:
 
+```bash
 $ lein repl
+```
 
 ### ClojureScript
 For ClojureScript currently Figwheel and Shadow-cljs are supported.
@@ -42,7 +44,7 @@ For ClojureScript currently Figwheel and Shadow-cljs are supported.
 #### Shadow-cljs
 Shadow-cljs folks do not need to start an interactive repl. It's enough to start the app like so:
 
-```
+```bash
 $ shadow-cljs watch <build>
 ```
 
@@ -51,7 +53,7 @@ For Calva to be able to connect the app needs to be started (opened in the brows
 #### Figwheel
 Start the ClojureScript REPL from the Clojure REPL prompt:
 
-```
+```clojure
  => (use 'figwheel-sidecar.repl-api) (start-figwheel!) (cljs-repl)
 ```
 
@@ -68,7 +70,7 @@ In VSCode, connect Calva: `ctrl+alt v, c`.
 ## Autolinting
 
 The extension comes with autolinting disabled. This is because you will need to have [Joker](https://github.com/candid82/joker) installed in order for it to work. You will probably want to have Joker installed regardless so, just do it and then enable autolinting by setting:
-```
+```json
 "calva.lintOnSave": true
 ```
 
@@ -80,7 +82,7 @@ That said, this one might be worth a mention here:
 
 ### Unrecognized macros
 One thing to note with this linter is that it doesn't do a full scan of all files and does not recognize macros it doesn't know about. Leading to false complains about `Unable to resolve symbol x`. You might now and then tell it about macros you use. Create a `.joker` file somewhere in the path from the root of your project to where you are using the macro (the project root might be the best choice), and add:
-```
+```clojure
 {:known-macros [some-ns/some-macro some-other-ns/some-other-macro]}
 ```
 Read more about Joker's linter mode here: https://github.com/candid82/joker#linter-mode

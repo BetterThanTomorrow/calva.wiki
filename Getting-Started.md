@@ -67,6 +67,10 @@ In VSCode, connect Calva: `ctrl+alt v, c`.
 
 **Note** If your workspace root is not the same as the project root of your Clojure project you must tell Calva which sub directory is the project root. Search for `calva.projectRootDirectory` in settings and modify the workspace settings. This path should be relative to the workspace root (which is why it defaults to `.`).
 
+## Customisations
+
+Don't like my defaults? I just started a new [[page about customising things|Customising Calva]] (work in progress).
+
 ## Autolinting
 
 The extension comes with autolinting disabled. This is because you will need to have [Joker](https://github.com/candid82/joker) installed in order for it to work. You will probably want to have Joker installed regardless so, just do it and then enable autolinting by setting:

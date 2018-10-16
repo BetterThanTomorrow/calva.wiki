@@ -9,12 +9,12 @@ To connect Calva to your project, the procedure is:
 
 ## Dependencies
 
-Calva depends on Cider and nREPL middleware. One place to configure them is in the `~/.lein/profiles.clj` like so:
+Calva depends on Cider and nREPL middleware. And it needs to be pretty up-to-date versions. One place to configure them is in the `~/.lein/profiles.clj` like so:
 
 ### Clojure
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.18.0-SNAPSHOT"]]
-        :dependencies [[org.clojure/tools.nrepl "0.2.13"]]}}
+{:repl {:plugins [[cider/cider-nrepl "0.18.0"]]
+        :dependencies [[nrepl "0.4.5"]]}}
 ```
 
 ### ClojureScript
@@ -25,8 +25,8 @@ For Figwheel, most projects has this setup in the project configuration file. Bu
 
 ```clojure
 {:repl {:plugins [[cider/cider-nrepl "0.18.0-SNAPSHOT"]]
-        :dependencies [[org.clojure/tools.nrepl "0.2.13"]
-                       [cider/piggieback "0.3.8"]
+        :dependencies [[nrepl "0.4.5"]
+                       [cider/piggieback "0.3.9"]
                        [figwheel-sidecar "0.5.16"]]
         :repl-options {:nrepl-middleware [cider.piggieback/wrap-cljs-repl]}}}
 ```
@@ -54,16 +54,16 @@ For Calva to be able to connect the app needs to be started (opened in the brows
 Start the ClojureScript REPL from the Clojure REPL prompt:
 
 ```clojure
- => (use 'figwheel-sidecar.repl-api) (start-figwheel!) (cljs-repl)
+ => (require '[figwheel-sidecar.repl-api :as figwheel]) (figwheel/start-figwheel!) (figwheel/cljs-repl)
 ```
 
-(Consider adding a `(start)` function in your projects `dev` namespace to pack these calls together.)
+(Consider adding something like a `(start)` function in your projects `user` namespace to pack these calls together.)
 
 The CLJS REPL will start when you open your app in the browser.
 
 ## Connecting
 
-In VSCode, connect Calva: `ctrl+alt v, c`.
+In VSCode, connect Calva: `ctrl+alt+v c`.
 
 **Note** If your workspace root is not the same as the project root of your Clojure project you must tell Calva which sub directory is the project root. Search for `calva.projectRootDirectory` in settings and modify the workspace settings. This path should be relative to the workspace root (which is why it defaults to `.`).
 

@@ -1,4 +1,4 @@
-Mostly Calva just works, but there are still some things to know beforehand. One good thing to know is that all commands and settings are of the category `Calva`, so bringing up the VSCode's list of commands or settings and searching for ”Calva” will take you a long way.
+Mostly Calva just works, but there are still some things to know beforehand. One good thing to know is that all commands and settings are of the category `Calva`, so bringing up the VSCode's list of commands and/or settings and searching for ”Calva” will take you a long way.
 
 To connect Calva to your project, the procedure is:
 
@@ -6,6 +6,25 @@ To connect Calva to your project, the procedure is:
 1. Start a REPL
    1. For ClojureScript, also start a cljs-repl
 2. Connect Calva
+
+## From scratch using the Reagent Leiningen template
+
+A quick way to get started with Clojure and ClojureScript is to use the [reagent-template](https://github.com/reagent-project/reagent-template) for [Leiningen](http://leiningen.org/). It has all the dependencies required if you use the `+cider` option when creating a new project. From a terminal:
+
+```
+$ lein new reagent <project-name> +cider
+$ cd <project-name>
+$ lein repl
+<project-name>.repl=> (user/start-fw) (user/cljs)
+```
+
+Note where the output says:
+```Starting server at http://0.0.0.0:3449```
+That's where you surf with your browser to see the Hello World-ish webb app you've just built.
+
+When you see the webb app running, open up `<project-name>` in VS Code and open a Clojure or ClojureScript file, then tell Calva to connect, `ctrl+alt+v c` (hold `ctrl` and `alt` down while pressing `v`, release all buttons and then press `c`). Then evaluate the file, `ctrl+alt+v enter` and everything should be set.
+
+Not into Reagent, or have an existing project you want to use with Calva? Read on.
 
 ## Dependencies
 

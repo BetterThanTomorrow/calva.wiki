@@ -1,31 +1,62 @@
-Currently Calva is mostly JavaScript renamed to `.ts`, but slowly being migrated to being mostly ClojureScript. The plan is to have most of the ”logic” build with ClojureScript while keeping the integration with VS Code in TypeScript. (There are reasons for this, that I'll find the time to write about some time.)
+Currently Calva is mostly JavaScript renamed to `.ts`, but slooooowly being migrated to being mostly ClojureScript. The plan is to have most of the ”logic” build with ClojureScript while keeping the integration with VS Code in TypeScript. (There are reasons for this, that I'll find the time to write about some time.)
 
-The ClojureScript parts are built into a JavaScript library using [`shadow-cljs`](http://shadow-cljs.org). This library is imported into the TypeScript files and it all is then compiled into the extension.
+The CLJS code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm module, [@cospaia/calva-lib](https://www.npmjs.com/package/@cospaia/calva-lib), that is then required from the TypeScript part of the Calva extension.
 
-## Setup
+Depending on what you want to contribute you might have to fork at least two repos: This one, and [calva-lib](/BetterThanTomorrow/calva-lib).
 
-Assuming you have `shadow-cljs` and `clojure` installed:
+## The setup:
 
-1. Open the project root directory in VS Code (`code .` if you have set up things like a boss)
-1. Open the integrated Terminal and `npm install`
-1. Run the build task: **Tasks -> Run Build Task…** and choose `Watch CLJS` and wait for it to compile the library and start watching (takes a little while).
-1. Run the build task `Watch TS` and wait for it to compile the Calva extension (goes really quickly).
+Consider saying hello in [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) at the Clojurians Slack.
+
+Unless you know that your change is on the extension/TypeScript end only, start with:
+
+### calva-lib
+1. Clone your fork of https://github.com/BetterThanTomorrow/calva-lib
+1. Most often you'll be branching off of `master` (the main branch).
+1. `npm install` (This will install, amongst other things, `shadow-cljs`)
+1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
+
+The dev process is like so:
+1. Run the `npm watch` build task. (This will run `shadow-cljs` and make it watch `:test` and `:calva-lib`.)
+1. Check the task Output pane and notice that tests are run.
+1. Connect Calva and choose the `node-repl` for your CLJS repl (it won't work with any of the build repls, unfortunately).
+1. Hack away. Every time you save, the tests are run.
+   1. Add/remove/modify any relevant test.
+1. Test the changes in the actual extension (see below about that setup).
+   1. Assuming it is setup this means switching to the *Calva* window and restart the extension host process (then switch to the extension host window and do your manual testing).
+
+
+For testing the changes to the actual extension you'll need to setup:
+
+### The extension 
+1. Clone your fork (I'll assume you do so in a sibling directory to `calva-lib`).
+1. Most often you'll be branching off of `master` (the main branch).
+1. `npm install`
+1. Open the project root directory in VS Code.
+
+The dev process depends a bit on wether you are hacking also on `calva-lib`. If you are, then start with:
+1. `npm link ../calva-lib/packages`
+
+Regardless, this:
+1. Run the build task **Watch TS**. Wait for it to compile the TypeScript code and start watching. (Only takes a second).
 1. Start the extension in debug mode (the Extension Host): `F5`.
-1. Connect Calva: `ctrl+alt+v c` and select the `:calva` build. (Switch off Calva's auto connect feature in Settings for this Workspace).
+1. Hack away. The watch task will rebuild the extension really quickly.
+   1. There are no automated tests for the extension, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).
+1. Restart the extension host when you have new code to test (regardless if it is `calva-lib`, or the `calva-fmt`, or both that has changed.
 
-_The `Watch CLJS` task starts with cleaning everything so it is important to start the tasks in the the above order and endure the little waiting between them._
 
-As you change CLJS code, `shadow-cljs` will recompile the library really fast. The TypeScript watcher will do the same with TS code. To test the changes you need to restart the Extension Host. (If you know how to get live reload to work, please let me know.)
+## Before sending pull requests
 
-For the CLJS code you can use the REPL connection to evaluate code inline or send it to the REPL. For TS code there is the debugger to assist.
+1. Make sure all tests pass. Please add some basic unit tests for any functionality in the ClojureScript code that you add or change.
+1. If you have changed `calva-lib`, then build a release build:
+   1. `npm run release`
+1. Restart the extension host in the **Calva** window and test that things still work. (You need to add the `^:export` meta-data to anything you want to be accessible from the requiring TypeScript code.)
+1. Package a `vsix` file:
+   1. `vsce package` (you might need to `npm install -g vsce` first.)
+   1.  Install the vsix it manually in your VS Code and do some testing that the production build works.
 
-Please don't hesitate to ask for assistance in the [#calva-dev](
-https://clojurians.slack.com/messages/calva-dev/) channel of the Clojurians Slack.
+## After sending pull requests
 
-## Pull Requests welcome!
+When you have issued your Pull Request it is best to ping me about it to catch my attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez` even.
 
-Currently development is being done directly to `master` so base your contribution branch in your fork there.
-
-When you have issued your Pull Request it is best to ping us about it to catch our attention. Again. [`#calva-dev` channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place to ping us.
-
-Please consider contributing to the porting, as this will be a lot of work. Contact us and we can discuss together how we should go about it.
+Please consider contributing to the porting of Calva to CLJS, as this will be a lot of work. Contact me and we can discuss together how we should go about it.

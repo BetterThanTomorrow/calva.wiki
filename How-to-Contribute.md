@@ -17,7 +17,7 @@ Unless you know that your change is on the extension/TypeScript end only, start 
 1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
 
 The dev process is like so:
-1. Run the `npm watch` build task. (This will run `shadow-cljs` and make it watch `:test` and `:calva-lib`.)
+1. Do **Run Build Task…** in VS Code and chose `npm: watch`. (This will run `shadow-cljs` and make it watch `:test` and `:calva-lib`.)
 1. Check the task Output pane and notice that tests are run.
 1. Connect Calva and choose the `node-repl` for your CLJS repl (it won't work with any of the build repls, unfortunately).
 1. Hack away. Every time you save, the tests are run.

@@ -30,7 +30,7 @@ Not into Reagent, or have an existing project you want to use with Calva? Read o
 
 Calva depends on nREPL and Cider nREPL middleware. I recommend these versions (for now:
 * `org.clojure/tools.nrepl` - 0.2.13
-* `cider/cider-nrepl` - 0.18.0
+* `cider/cider-nrepl` - 0.19.0
 
 I you are using Leiningen you do not need to add the `nrepl` dependency, just the `cider-nrepl` one.
 
@@ -38,7 +38,8 @@ One place to configure it (if you're using Leiningen) is in the `~/.lein/profile
 
 ### Clojure
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.18.0"]]}}
+{:repl {:plugins [[cider/cider-nrepl "0.19.0"]]
+        :dependencies [[nrepl "0.5.3"]]}}
 ```
 
 ### ClojureScript
@@ -48,7 +49,7 @@ Depends on if you are using Figwheel or Shadow-cljs. For shadow-cljs see the [Ca
 For Figwheel, most projects has this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view), will look like so:
 
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.18.0"]]
+{:repl {:plugins [[cider/cider-nrepl "0.19.0"]]
         :dependencies [[cider/piggieback "0.3.10"]
                        [figwheel-sidecar "0.5.16"]]
         :repl-options {:nrepl-middleware [cider.piggieback/wrap-cljs-repl]}}}

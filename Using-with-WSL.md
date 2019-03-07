@@ -1,4 +1,3 @@
-# Instructions for WSL
 If you want to use this extension with WSL, there are a few things that need to be configured first.
 
 1. The `useWSL` option must be set to `true` and you must add a valid WSL path to the `jokerPath` option.

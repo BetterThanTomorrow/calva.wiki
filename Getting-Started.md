@@ -44,7 +44,9 @@ One place to configure it (if you're using Leiningen) is in the `~/.lein/profile
 
 ### ClojureScript
 
-Depends on if you are using Figwheel or Shadow-cljs. For shadow-cljs see the [Calva section](https://shadow-cljs.github.io/docs/UsersGuide.html#_calva_vs_code) in the shadow-cljs User Guide.
+Depends on if you are using Figwheel, Figwheel-main or Shadow-cljs. For shadow-cljs see the [Calva section](https://shadow-cljs.github.io/docs/UsersGuide.html#_calva_vs_code) in the shadow-cljs User Guide.
+
+#### Figwheel with leiningen
 
 For Figwheel, most projects has this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view), will look like so:
 
@@ -74,7 +76,7 @@ $ shadow-cljs watch <build>
 
 For Calva to be able to connect the app needs to be started (opened in the browser or node running). Again see the [Calva section](https://shadow-cljs.github.io/docs/UsersGuide.html#_calva_vs_code) in the shadow-cljs User Guide.
 
-#### Figwheel
+#### Figwheel with leiningen
 Start the ClojureScript REPL from the Clojure REPL prompt:
 
 ```clojure
@@ -84,6 +86,31 @@ Start the ClojureScript REPL from the Clojure REPL prompt:
 (Consider adding something like a `(start)` function in your projects `user` namespace to pack these calls together.)
 
 The CLJS REPL will start when you open your app in the browser.
+
+
+#### Figwheel-main with cli tools
+
+Start an nrepl server and a repl
+
+```sh
+clj -Sdeps "{:deps {cider/piggieback {:mvn/version \"0.4.0\"} nrepl {:mvn/version \"0.6.0\"}}}" -m nrepl.cmdline --middleware "[cider.piggieback/wrap-cljs-repl]" -i
+```
+
+Paste and run following in the running repl to start your figwheel-main build named `dev`, and a cljs repl
+
+```clj
+(require '[figwheel.main.api :as fig])
+(fig/start "dev")
+```
+
+In `VSCode settings -> Extensions -> Calva -> Calva: Start CLJSREPLCommand`, paste the following to make the editor able to evaluate cljs through cider.piggieback over nrepl
+
+```
+(do
+  (require '[cider.piggieback :refer [cljs-repl]] 
+           '[figwheel.main.api :refer [repl-env]])
+  (cljs-repl (repl-env "dev")))
+```
 
 ## Connecting
 

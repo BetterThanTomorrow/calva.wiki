@@ -109,7 +109,7 @@ In `VSCode settings -> Extensions -> Calva -> Calva: Start CLJSREPLCommand`, pas
 (do
   (require '[cider.piggieback :refer [cljs-repl]] 
            '[figwheel.main.api :refer [repl-env]])
-  (cljs-repl (repl-env "dev") :output-dir “target/public/cljs-out/dev”))
+  (cljs-repl (repl-env "dev") :output-dir "target/public/cljs-out/dev"))
 ```
 
 ## Connecting

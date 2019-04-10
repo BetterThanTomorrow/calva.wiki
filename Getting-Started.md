@@ -38,8 +38,8 @@ One place to configure it (if you're using Leiningen) is in the `~/.lein/profile
 
 ### Clojure
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.19.0"]]
-        :dependencies [[nrepl "0.5.3"]]}}
+{:repl {:plugins [[cider/cider-nrepl "0.21.2-SNAPSHOT"]]
+        :dependencies [[nrepl "0.6.0"]]}}
 ```
 
 ### ClojureScript
@@ -51,9 +51,10 @@ Depends on if you are using Figwheel, Figwheel-main or Shadow-cljs. For shadow-c
 For Figwheel, most projects has this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view), will look like so:
 
 ```clojure
-{:repl {:plugins [[cider/cider-nrepl "0.19.0"]]
-        :dependencies [[cider/piggieback "0.3.10"]
-                       [figwheel-sidecar "0.5.16"]]
+{:repl {:plugins [[cider/cider-nrepl "0.21.2-SNAPSHOT"]]
+        :dependencies [[nrepl "0.6.0"]
+                       [cider/piggieback "0.4.0"]
+                       [figwheel-sidecar "0.5.18"]]
         :repl-options {:nrepl-middleware [cider.piggieback/wrap-cljs-repl]}}}
 ```
 

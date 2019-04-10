@@ -20,4 +20,4 @@ Then, from VS Code, open up a `clj`,`cljs`, or `edn` file in your project root a
 ## Contributing
 Interested in contributing? See [[How to Contribute]].
 
-*NB* Right now the development is carried out on a branch. You should visit [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) on the Cojurians Slack to have a chat first so that you base your PRs off on the right stuff.
+*NB* Right now the development is carried out on the `dev` branch. You should visit [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) on the Cojurians Slack to have a chat first so that you base your PRs off on the right stuff.

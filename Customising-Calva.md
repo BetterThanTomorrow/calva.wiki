@@ -42,3 +42,15 @@ For some reason, VS Code themes lack special highlighting of keywords. The fix i
 ```
 
 (Change `before` to whatever keybinding you are comfortable with!)
+
+## Add Clojure Warrior
+
+To get some great help with seeing the structure of your code I recommend installing [https://github.com/tonsky/clojure-warrior](Clojure Warrior). It gives you Rainbow Parens and also has a much saner highlighting of the current matching paren than the built in VS Code one. Then also add this to your `settings.json`:
+
+```json
+    "[clojure]": {
+        "editor.matchBrackets": false
+    },
+```
+
+Which will stop VS Code's default (and strange) matching for Clojure files.

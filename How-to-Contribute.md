@@ -17,6 +17,8 @@ The dev process is like so:
    * Wait for it to build and run the tests. (You'll see this happening in the *Terminal* spawned to run the task.)
 1. Run the build task **Watch TS**.
    1. Wait for it to compile the TypeScript code and start watching. (Only takes a second).
+1. Run the build task **Watch Webpack**.
+   1. Wait for it build its stuff and start watching. (This also only takes a second).
 1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with the a cljs REPL server you can connect to.)
 1. Go back to the Calva code and connect to the REPL.
    1. Choose to connect to the `:calva-lib` cljs REPL.

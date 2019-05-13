@@ -48,7 +48,7 @@ Depends on if you are using Figwheel, Figwheel-main or Shadow-cljs. For shadow-c
 
 #### Figwheel with leiningen
 
-For Figwheel, most projects has this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view), will look like so:
+For Figwheel, most projects have this setup in the project configuration file. But you can have it configured in your profiles.clj as well. A complete repl profile (from Calva's point of view), will look like so:
 
 ```clojure
 {:repl {:plugins [[cider/cider-nrepl "0.21.2-SNAPSHOT"]]
@@ -66,7 +66,7 @@ $ lein repl
 ```
 
 ### ClojureScript
-For ClojureScript currently Figwheel and Shadow-cljs are supported.
+For ClojureScript currently, Figwheel and Shadow-cljs are supported.
 
 #### Shadow-cljs
 Shadow-cljs folks do not need to start an interactive repl. It's enough to start the app like so:
@@ -91,7 +91,7 @@ The CLJS REPL will start when you open your app in the browser.
 
 #### Figwheel-main with cli tools
 
-Start an nrepl server and a repl
+Start a nrepl server and a repl
 
 ```sh
 clj -Sdeps "{:deps {cider/piggieback {:mvn/version \"0.4.0\"} nrepl {:mvn/version \"0.6.0\"}}}" -m nrepl.cmdline --middleware "[cider.piggieback/wrap-cljs-repl]" -i
@@ -117,7 +117,7 @@ In `VSCode settings -> Extensions -> Calva -> Calva: Start CLJSREPLCommand`, pas
 
 In VSCode, connect Calva: `ctrl+alt+v c`.
 
-**Note** If your workspace root is not the same as the project root of your Clojure project you must tell Calva which sub directory is the project root. Search for `calva.projectRootDirectory` in settings and modify the workspace settings. This path should be relative to the workspace root (which is why it defaults to `.`).
+**Note** If your workspace root is not the same as the project root of your Clojure project you must tell Calva which subdirectory is the project root. Search for `calva.projectRootDirectory` in settings and modify the workspace settings. This path should be relative to the workspace root (which is why it defaults to `.`).
 
 ## Customisations
 
@@ -151,7 +151,7 @@ See [[Using with WSL]]
 ### Paredit & Parinfer
 Calva works nicely together with [Paredit](https://marketplace.visualstudio.com/items?itemName=cospaia.paredit-revived). Make sure you use the maintained version. We call it **Paredit Revived**.
 
-However [Parinfer](https://marketplace.visualstudio.com/items?itemName=shaunlebron.vscode-parinfer) clashes with the auto adjustment of indents feature. Therefore Calva provides a command for toggling the auto adjustment off and on (`ctrl+alt+v tab`), just like Parinfer has commands for enabling and disabling its assistance.
+However, [Parinfer](https://marketplace.visualstudio.com/items?itemName=shaunlebron.vscode-parinfer) clashes with the auto adjustment of the indents feature. Therefore Calva provides a command for toggling the auto adjustment off and on (`ctrl+alt+v tab`), just like Parinfer has commands for enabling and disabling its assistance.
 
 Consider these settings for keeping auto adjust of indents on:
 ```json

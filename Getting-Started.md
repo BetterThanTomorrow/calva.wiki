@@ -32,7 +32,7 @@ Calva depends on nREPL and Cider nREPL middleware. I recommend these versions (f
 * `org.clojure/tools.nrepl` - 0.2.13
 * `cider/cider-nrepl` - 0.19.0
 
-I you are using Leiningen you do not need to add the `nrepl` dependency, just the `cider-nrepl` one.
+If you are using Leiningen you do not need to add the `nrepl` dependency, just the `cider-nrepl` one.
 
 One place to configure it (if you're using Leiningen) is in the `~/.lein/profiles.clj` like so:
 

@@ -44,3 +44,29 @@ To get some great help with seeing the structure of your code I recommend instal
 ```
 
 Which will stop VS Code's default (and strange) matching for Clojure files.
+
+## Wrap using `(`, `[`, `{` (like Cursive)
+
+Something I use in IntelliJ/Cursive is the ability to select an expression and hit one of `(`, `[`, `{` to wrap it. And after wrapping the expression I don't want the selection anymore, so if I were wrapping `(foo)` then I would want to get `( | (foo))` where `|` would be my cursor.
+
+Here's how you can make this work with Calva Paredit: Update all of the `Paredit: Wrap Around ...` commands so that their respective shortcuts are the wrappers themselves and update the `when` clause to include `editorHasSelection` (otherwise when you open a paren and the next expression would get slurped in).
+
+The change would look like this in your `keybindings.json`: 
+
+```
+    {
+        "key": "shift+9",
+        "command": "paredit.wrapAroundParens",
+        "when": "editorTextFocus && editorHasSelection && !editorReadOnly && editorLangId =~ /clojure|scheme|lisp/ && paredit:keyMap =~ /original|strict/"
+    },
+    {
+        "key": "[",
+        "command": "paredit.wrapAroundSquare",
+        "when": "editorHasSelection && editorTextFocus && !editorReadOnly && editorLangId =~ /clojure|scheme|lisp/ && paredit:keyMap =~ /original|strict/"
+    },
+    {
+        "key": "shift+[",
+        "command": "paredit.wrapAroundCurly",
+        "when": "editorHasSelection && editorTextFocus && !editorReadOnly && editorLangId =~ /clojure|scheme|lisp/ && paredit:keyMap =~ /original|strict/"
+    }
+```

@@ -29,8 +29,8 @@ Not into Reagent, or have an existing project you want to use with Calva? Read o
 ## Dependencies
 
 Calva depends on nREPL and Cider nREPL middleware. I recommend these versions (for now:
-* `org.clojure/tools.nrepl` - 0.2.13
-* `cider/cider-nrepl` - 0.19.0
+* `org.clojure/tools.nrepl` - 0.6.0
+* `cider/cider-nrepl` - 0.21.1
 
 If you are using Leiningen you do not need to add the `nrepl` dependency, just the `cider-nrepl` one.
 

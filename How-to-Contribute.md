@@ -1,7 +1,5 @@
 Calva is mostly TypeScript, but some things are written in ClojureScript.
 
-The following assumes you are basing your contributions on the `dev` branch, which you should. There are currently big changes there, compared to `master`.
-
 The CLJS code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm library, that is then required from TypeScript.
 
 ## The setup:
@@ -10,7 +8,7 @@ Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calv
 
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
 1. `npm install` (This will install, amongst other things, `shadow-cljs`)
-1. Open the project root directory and a cljs file in it in VS Code. (You are using VS Code and Calva, right?)
+1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
 
 The dev process is like so:
 1. Do **Run Build Task…** in VS Code and choose **Watch CLJS**.
@@ -38,5 +36,3 @@ The dev process is like so:
 ## After sending pull requests
 
 When you have issued your Pull Request it is best to ping me about it to catch my attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez` even.
-
-Please consider contributing to the porting of Calva to CLJS, as this will be a lot of work. Contact me and we can discuss together how we should go about it.

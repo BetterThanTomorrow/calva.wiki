@@ -1,3 +1,7 @@
+This is mostly for _Calva Legacy_ users. _You should not be one of those, please upgrade_, and please see [[About Calva Jack-in]] for information about how to connect with the new Calva.
+
+---
+
 To connect Calva to your project, the procedure is:
 
 0. Set up dependencies

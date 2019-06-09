@@ -20,7 +20,7 @@ _Disclaimer: I only went as far as trying it in a very basic scenario so I don't
 1. Windows 10 Home
 1. Enable WSL
 1. Install Ubuntu in WSL
-1. Install Java 8 in WSL (Java 11 does not seem to work at the jack-in startup with some illegal reflection error)
+1. Install Java in WSL
 1. Install latest Clojure in WSL
 1. Install the Remote - WSL extension in VS Code
 1. Launch remote window

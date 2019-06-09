@@ -2,21 +2,25 @@ Calva was recently updated with changes to how to connect to your project's REPL
 
 ## Let Calva start the REPL for you
 
-The major new feature here is that Calva can start the REPL for you. This way Calva can make sure it is started with the dependencies needed for a working Clojure and/or ClojureScript session.
-
-This is often referred to as **Jack in** (because that is what it is called in CIDER).
+The major new feature here is that Calva can now start the REPL for you. This way Calva can make sure it is started with the dependencies needed for a working Clojure and/or ClojureScript session. This is often referred to as **Jack in** (because that is what it is called in CIDER).
 
 So, if you are a user of the previous version of Calva, and used to start the REPL yourself and then connect to it, I recommend that you now try to use **Jack in** instead.
 
 Like so:
 
-1. Open your project in VS Code.
+1. Open your project root directory in VS Code.
 1. Issue the command **Start a REPL project and connect**: `ctrl+alt+c ctrl+alt+j`.
 1. Answer the quick-pick prompts telling Calva about project types and what profiles to start.
 
 ### Troubleshooting
 
 This feature is new and still has some troubles supporting things it should support. I'm at work fixing those issues, so this section should hopefully shrink in the future.
+
+### No Clojure project files found
+
+If you get a message like this
+   Cannot find project, no project.clj, deps.edn or shadow-cljs.edn.
+Chances are that your vscode workspace root is not the same as your Clojure project root.
 
 #### Jack-in with lein and Windows Powershell
 
@@ -33,4 +37,3 @@ However, just as before it can be tricky to get the dependencies right. Consider
 Even better: Copying that command line gives you the command to start the REPL with the correct dependencies.
 
 All this said, I still recommend you challenge the conclusion that you can't use Jack-in.
-

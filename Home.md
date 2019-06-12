@@ -2,7 +2,10 @@ Welcome to the Calva wiki!
 
 ## Getting Started with Calva
 
-Please see the project [README](https://github.com/BetterThanTomorrow/calva#how-to-connect-calva-to-your-project)
+Please see the project [README](https://github.com/BetterThanTomorrow/calva#how-to-connect-calva-to-your-project).
+
+## Put Calva to Use
+* [[Code Evaluation Tips]]
 
 ## Contributing
 Interested in contributing? See [[How to Contribute]].

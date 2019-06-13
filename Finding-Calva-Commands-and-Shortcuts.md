@@ -3,7 +3,7 @@ Calva relies a lot on that VS Code makes it really easy to find commands by open
 To leverage this, all Calva commands are prefixed with `Calva`. As an example, say you want to evaluate a form and pretty print it. Then you can do this:
 
 1. Open the command palette
-2. Typ `calevpr` 
+2. Type `calevpr` 
 
 VS Code will match `cal` to ”**Cal**va”, `ev` to ”**Ev**aluate”, and `pr` to ”**pr**etty” in ”**pr**etty print”. It looks like so:
 

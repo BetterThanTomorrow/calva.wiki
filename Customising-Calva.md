@@ -35,7 +35,7 @@ Are you a vim extension user? See: [[Using with VIM extension]].
 
 ## Add Clojure Warrior
 
-To get some great help with seeing the structure of your code I recommend installing [https://github.com/tonsky/clojure-warrior](Clojure Warrior). It gives you Rainbow Parens and also has a much saner highlighting of the current matching paren than the built in VS Code one. Then also add this to your `settings.json`:
+To get some great help with seeing the structure of your code I recommend installing [Clojure Warrior](https://github.com/tonsky/clojure-warrior). It gives you Rainbow Parens and also has a much saner highlighting of the current matching paren than the built in VS Code one. Then also add this to your `settings.json`:
 
 ```json
     "[clojure]": {

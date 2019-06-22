@@ -30,20 +30,10 @@ For some reason, VS Code themes lack special highlighting of keywords. The fix i
 
 ## Key bindings
 * These key binds replace the default Calva ”prefix”, `ctrl+alt+v` to just `alt+v`: [WebWItch's keybindings.json](https://gist.github.com/WebWitch/2bfca0eeba1c92d3200076e051eba0fd) (Please note, that `alt+v` does not work for some locales, but for when it works it is much less clunky than the default prefix).
+* Here the Calva key is switched for `ctrl+,`: [manas_marthi's keybindings](https://gist.github.com/pikeview/317f639091f57c3055681b06f0dc791a)
 
 Are you a vim extension user? See: [[Using with VIM extension]].
 
-## Add Clojure Warrior
-
-To get some great help with seeing the structure of your code I recommend installing [Clojure Warrior](https://github.com/tonsky/clojure-warrior). It gives you Rainbow Parens and also has a much saner highlighting of the current matching paren than the built in VS Code one. Then also add this to your `settings.json`:
-
-```json
-    "[clojure]": {
-        "editor.matchBrackets": false
-    },
-```
-
-Which will stop VS Code's default (and strange) matching for Clojure files.
 
 ## Wrap using `(`, `[`, `{` (like Cursive)
 

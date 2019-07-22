@@ -11,19 +11,20 @@ Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calv
 1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
 
 The dev process is like so:
-1. Do **Run Build Task…** in VS Code and choose **Watch CLJS**.
-   * Wait for it to build and run the tests. (You'll see this happening in the *Terminal* spawned to run the task.)
+1. Jack in Calva to Calva itself. This will build the JS library used which is then used by the TS code.
+   1. Choose to connect to the `:calva-lib` cljs REPL.
+   2. Wait for it to build and run the tests. (You'll see this happening in the *Terminal* spawned to run the Jack-in task.)
 1. Run the build task **Watch TS**.
    1. Wait for it to compile the TypeScript code and start watching. (Only takes a second).
 1. Run the build task **Watch Webpack**.
    1. Wait for it build its stuff and start watching. (This also only takes a second).
-1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with the a cljs REPL server you can connect to.)
-1. Go back to the Calva code and connect to the REPL.
-   1. Choose to connect to the `:calva-lib` cljs REPL.
+1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with the a cljs REPL server you Calva will connect to.)
 1. Hack away. The watch task will rebuild the extension really quickly.
    * You'll find the output from both build task in their respective vscode Terminal view.
    * *NB*: There are no automated tests for the TS code, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).
-1. Restart the extension host when you have new code to test.
+1. Restart the extension host when you have new TS code to test (CLJS code will hot-reload).
+
+**Good to know**: If you are working with TS code only, then you only need to do the Jack-in once.
 
 
 ## Before sending pull requests

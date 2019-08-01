@@ -13,20 +13,20 @@ For some reason, VS Code themes lack special highlighting of keywords. The fix i
                 "settings": {
                     "foreground": "#9cdcfeff"
                 }
-            },
-            {
-                "scope": [
-                    "punctuation.section.expression.begin.clojure",
-                    "punctuation.section.expression.end.trailing.clojure"
-                ],
-                "settings": {
-                    "foreground": "#999"
-                }
             }
         ]
     }
 ```
 
+## `(comment)` highlighting
+
+Calva bundles [Clojure Warrior](/tonsky/clojure-warrior) which provides syntax highlighting for `comment` and `#_`. It defaults to dimming both. If you are like me and use `comment` in your source files for testing code, you might want to rather literally _highlight_ that code. I have this in my `settings.json`, which does that:
+
+```json
+    "clojureWarrior.commentFormStyle": {
+        "fontStyle": "italic"
+    }
+```
 
 ## Key bindings
 * These key binds replace the default Calva ”prefix”, `ctrl+alt+v` to just `alt+v`: [WebWItch's keybindings.json](https://gist.github.com/WebWitch/2bfca0eeba1c92d3200076e051eba0fd) (Please note, that `alt+v` does not work for some locales, but for when it works it is much less clunky than the default prefix).

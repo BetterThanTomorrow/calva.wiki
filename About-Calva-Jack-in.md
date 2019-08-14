@@ -1,12 +1,14 @@
-Calva was recently updated with changes to how to connect to your project's REPL.
+Or: How to connect Calva to your projects REPL.
+
+The preferred way is to:
 
 ## Let Calva start the REPL for you
 
-The major new feature here is that Calva can now start the REPL for you. This way Calva can make sure it is started with the dependencies needed for a working Clojure and/or ClojureScript session. This is often referred to as **Jack in** (because that is what it is called in CIDER).
+This way Calva can make sure it is started with the dependencies needed for a working Clojure and/or ClojureScript session. This is often referred to as **Jack in** (because that is what it is called in CIDER).
 
-So, if you are a user of the previous version of Calva, and used to start the REPL yourself and then connect to it, I recommend that you now try to use **Jack in** instead.
+Jack-in supports both CLJ and for CLJS, and has built-in configurations for **Leiningen**, **Clojure CLI**, and **shadow-cljs** projects, as well as for the CLJS repl types: **Figwheel Main**, **lein-fiwgheel** (legacy Figwheel), and **shadow-cljs**. 
 
-Like so:
+It works like so:
 
 1. Open your project root directory in VS Code.
 1. Issue the command **Start a REPL project and connect**: `ctrl+alt+c ctrl+alt+j`.

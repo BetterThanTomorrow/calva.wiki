@@ -12,21 +12,15 @@ It works like so:
 1. Issue the command **Start a REPL project and connect**: `ctrl+alt+c ctrl+alt+j`.
 1. Answer the quick-pick prompts telling Calva about project types and what profiles to start.
 
+### Aliases, profiles, builds
+
+When Jack-in starts it will depend on the project type, and whether ClojureScript is involved or not, and if it is, what kind of ClojureScript project, what will happen next. Calva will analyze the project files and will then give you prompts with selections based on what is found there.
+
+You will need some basic knowledge about the project and the project type terminologies to answer the prompts. We intend to make tutorials for some of the more common starter projects, but that's lacking so far.
+
 ### Troubleshooting
 
-This feature is new and still has some troubles supporting things it should support. I'm at work fixing those issues, so this section should hopefully shrink in the future.
-
-### No Clojure project files found
-
-If you get a message like this
-   Cannot find project, no project.clj, deps.edn or shadow-cljs.edn.
-Chances are that your vscode workspace root is not the same as your Clojure project root.
-
-#### Jack-in with lein and Windows Powershell
-
-At the moment the **lein** Jack-in does not work if VS Code uses **Powershell**. Change the default shell from **Powershell** to **Cmd** for now. To do it, press ctrl+shift+P and type 'Terminal' and choose "Select default shell" from search drop down.
-
-_Please note that this does not effect **cli/deps** Jack-in, which assumes Powershell._
+There are currently some issues with Jack-in on Linux, that we yet haven't figured out. The workaround is to use the standalone connect instead. Even if that can be a bit tricky to get right...
 
 ## Connecting w/o Jack-in
 

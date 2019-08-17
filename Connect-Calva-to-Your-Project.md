@@ -1,6 +1,4 @@
-Or: How to connect Calva to your projects REPL.
-
-The preferred way is to:
+A.k.a Jack in
 
 ## Let Calva start the REPL for you
 

@@ -1,4 +1,4 @@
-This is mostly for _Calva Legacy_ users. _You should not be one of those, please upgrade_, and please see [[About Calva Jack-in]] for information about how to connect with the new Calva.
+This is mostly for _Calva Legacy_ users. _You should not be one of those, please upgrade_, and please see [[Connect Calva to Your Project]] for information about how to connect with the new Calva.
 
 ---
 
@@ -110,7 +110,7 @@ In `VSCode settings -> Extensions -> Calva -> Calva: Start CLJSREPLCommand`, pas
 
 ```
 (do
-  (require '[cider.piggieback :refer [cljs-repl]] 
+  (require '[cider.piggieback :refer [cljs-repl]]
            '[figwheel.main.api :refer [repl-env]])
   (cljs-repl (repl-env "dev") :output-dir "target/public/cljs-out/dev"))
 ```

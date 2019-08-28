@@ -34,7 +34,7 @@ The dev process is like so:
    1. `vsce package` (you might need to `npm install -g vsce` first.)
    1.  Install the vsix it manually in your VS Code and do some testing that the production build works.
 
-Note: On Windows, uninstalling extensions does not seem to remove the extension folder in `~.vscode/extensions`. So if you don't rename/reversion your custom vsix, if you install and uninstall and then try to install the Marketplace version of Calva, you may notice your custom changes are still in effect. To fix this, uninstall the extension, remove the extension folder, and reinstall.
+Note: On Windows, uninstalling extensions does not seem to remove the extension folder in `~.vscode/extensions`. So if you don't rename/reversion your custom vsix, if you install your custom vsix and uninstall it and then try to install the Marketplace version of Calva, you may notice your custom changes are still in effect. To fix this, uninstall the extension, remove the extension folder, and reinstall.
 
 ## After sending pull requests
 

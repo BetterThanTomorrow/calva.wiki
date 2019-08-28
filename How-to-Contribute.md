@@ -18,7 +18,7 @@ The dev process is like so:
    1. Wait for it to compile the TypeScript code and start watching. (Only takes a second).
 1. Run the build task **Watch Webpack**.
    1. Wait for it build its stuff and start watching. (This also only takes a second).
-1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with the a cljs REPL server you Calva will connect to.)
+1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with a cljs REPL server your Calva will connect to.)
 1. Hack away. The watch task will rebuild the extension really quickly.
    * You'll find the output from both build task in their respective vscode Terminal view.
    * *NB*: There are no automated tests for the TS code, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).

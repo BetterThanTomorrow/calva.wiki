@@ -7,11 +7,10 @@ The CLJS code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm
 Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) at the Clojurians Slack. Then:
 
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
-1. Checkout the `development` branch.
 1. `npm install` (This will install, amongst other things, `shadow-cljs`)
 1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
 
-The dev process is like so:
+The dev process looks like so:
 1. Run the build task **Watch TS**.
    1. Wait for it to compile the TypeScript code and start watching. (Only takes a second).
 1. Run the build task **Watch Webpack**.
@@ -27,12 +26,13 @@ The dev process is like so:
 
 ## Before sending pull requests
 
+1. Consider having your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<faeture-name>`.
 1. Make sure all tests pass. Please add some basic unit tests for any functionality in the ClojureScript code that you add or change.
 1. Package a `vsix` file:
    1. _Note:_ It is good practice to hack the version of Calva in `package.json` before packaging. On Windows it seems this is even necessary in order to install Calva from the extension marketplace. _Don't commit this change._
    1. `vsce package` (you might need to `npm install -g vsce` first.)
    1.  Install the vsix in your VS Code (from the Extensions pane) and do some testing that the production build works.
-1. Make sure you are directing the pull request at the `development` branch.
+1. Make sure you are directing the pull request at the `master` branch, unless you have reasons to target some other branch.
 1. Mention any issues you are addressing or fixing. (Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable.)
 
 

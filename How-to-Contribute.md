@@ -37,7 +37,7 @@ That said:
 
 ## After Sending Pull Requests
 
-When you have issued your pull request, it is best to ping us about it to catch my attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez` and `@ksthen` even.
+When you have issued your pull request, it is best to ping us about it to catch our attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez` and `@ksthen` even.
 
 We will try to get back to you quickly with our assessment of wether this PR fits the Calva path. Depending on the nature of the change it might need some discussion.
 

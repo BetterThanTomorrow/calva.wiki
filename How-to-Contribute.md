@@ -1,14 +1,14 @@
-Calva is mostly TypeScript, but some things are written in ClojureScript.
+There are many ways to contribute. Test, make tutorials, cheer us on, etcetera. This document is so far about introcuding changes to Calva.
 
-The CLJS code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm library, that is then required from TypeScript.
+Calva is mostly TypeScript, but some things are written in ClojureScript. The cljs code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm library, that is then required from TypeScript.
 
-## The setup:
+## The Setup:
 
 Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) at the Clojurians Slack. Then:
 
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
-1. `npm install` (This will install, amongst other things, `shadow-cljs`)
 1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
+1. Open an integrated Terminal and `npm install`
 
 The dev process looks like so:
 1. Run the build task **Watch TS**.
@@ -22,20 +22,31 @@ The dev process looks like so:
 1. Hack away. The watch task will rebuild the extension really quickly.
    * You'll find the output from both build task in their respective vscode Terminal view, and for the cljs part in its Jack-in terminal.
    * *NB*: There are no automated tests for the TS code, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).
-1. Restart the extension host when you have new TS code to test (CLJS code will hot-reload, just as you are used to).
+1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
 
-## Before sending pull requests
+## Before Sending Pull Requests
 
-1. Consider having your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<faeture-name>`.
-1. Make sure all tests pass. Please add some basic unit tests for any functionality in the ClojureScript code that you add or change.
-1. Package a `vsix` file:
-   1. _Note:_ It is good practice to hack the version of Calva in `package.json` before packaging. On Windows it seems this is even necessary in order to install Calva from the extension marketplace. _Don't commit this change._
-   1. `npx vsce package`
-   1.  Install the VSIX in your VS Code (from the Extensions pane) and do some testing that the production build works.
-1. Make sure you are directing the pull request at the `master` branch, unless you have reasons to target some other branch.
-1. Mention any issues you are addressing or fixing. (Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable.)
+Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**
+
+That said:
+
+* Consider filing an issue for the thing you are fixing, wether it is a bug, a change to a feature, or a new feature.
+* Consider having your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<super-short-feature-title>`.
+* Make sure you are directing the pull request at the `master` branch, unless you have reasons to target some other branch.
+* In PR commit message, mention any issues you are addressing or fixing. Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable.
+
+## After Sending Pull Requests
+
+When you have issued your pull request, it is best to ping us about it to catch my attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez` and `@ksthen` even.
+
+We will try to get back to you quickly with our assessment of wether this PR fits the Calva path. Depending on the nature of the change it might need some discussion.
+
+We use [Circle-CI](https://circleci.com/) to automatically build any updates to a PR. It will run the automated tests and give you feedback on the PR page on Github. It will also build a VSIX package for you. _Every time you have pushed updates to the PR, please download it and smoke test it some._ Our release process relies on that the VSIX packages are sanity checked along the development process.
 
 
-## After sending pull requests
+## To Get Your PR Merged
+1. The Calva team will have to agree it fits the path Calva is travelling along.
+1. All tests must pass. Please add some basic unit tests if the code base it affects has unit tests. (Currently only the ClojureScript parts.)
+1. The VSIX package is tested by you.
 
-When you have issued your Pull Request it is best to ping us about it to catch my attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez` and `@ksthen` even.
+Happy Calva coding! ❤️

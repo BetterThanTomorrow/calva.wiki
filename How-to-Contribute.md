@@ -30,8 +30,8 @@ The dev process looks like so:
 1. Make sure all tests pass. Please add some basic unit tests for any functionality in the ClojureScript code that you add or change.
 1. Package a `vsix` file:
    1. _Note:_ It is good practice to hack the version of Calva in `package.json` before packaging. On Windows it seems this is even necessary in order to install Calva from the extension marketplace. _Don't commit this change._
-   1. `vsce package` (you might need to `npm install -g vsce` first.)
-   1.  Install the vsix in your VS Code (from the Extensions pane) and do some testing that the production build works.
+   1. `npx vsce package`
+   1.  Install the VSIX in your VS Code (from the Extensions pane) and do some testing that the production build works.
 1. Make sure you are directing the pull request at the `master` branch, unless you have reasons to target some other branch.
 1. Mention any issues you are addressing or fixing. (Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable.)
 

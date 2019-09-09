@@ -1,7 +1,0 @@
-For some platforms and keyboard settings, keyboard bindings used by Calva also are "dead keys" on the keyboard. For example on many Macs, typing an `ë` can be done by pressing `OPTION-u` (for umlaut) followed by the `e`. Similarly, `OPTION-e` (for "accent aigu" or acute accent) plus an `i` gives `í`. 
-
-This last example conflicts with the default keybindings of Calva, specifically with "send the current form (or selection) to REPL and evaluate it", which is `CTRL-OPTION-c` `OPTION-e`. Suppose you have a selection and activate that command using the keyboard, it will not only perform the action, but also trigger the dead key for the acute accent. Typing another key after that will cause the selection to be replaced with `í` (for example, depending on the key that you typed).  And surely for other keyboards there are other examples. It's very difficult for Calva to solve this in a way that it works for everybody, always. 
-
-So what to do? You're best off reconfiguring the conflicting keyboard binding(s) yourself, using VSCode's Keyboard Shortcuts UI. Find the command with the conflicting binding, and assign a different one.
-
-> *Tip:* On a Mac, for the command mentioned above ("send the current form (or selection) to REPL and evaluate it") a good alternative is to map it to `CTRL+OPTION+c` `CTRL-OPTION-e`. When using it, you don't even have to lift the `CTRL` and `OPTION` keys between the `c` and `e`. In other words, you just press and hold `CTRL` and `OPTION`, and then hit `c` and `e` after each other.

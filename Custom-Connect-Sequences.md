@@ -43,9 +43,7 @@ Setting for a full-stack application. It starts the backend server when the CLJ 
         {
             "name": "Example Sequence",
             "projectType": "Clojure-CLI",
-            "afterCLJReplJackInCode": {
-                "code": "(go)"
-            },
+            "afterCLJReplJackInCode": "(go)",
             "cljsType": {
                 "startCode": "(do (require '[cljs-test.main :refer :all])(start-nrepl+fig))",
                 "isStartedRegExp": "Prompt will show",

@@ -1,22 +1,26 @@
 Don't like the defaults? On this page we can collect some of the customisations that people have done, and maybe write a thing or two about it some day.
 
 ## Keyword highlighting
-For some reason, VS Code themes lack special highlighting of keywords. The fix involves you putting something like this in your `settings.json`:
+Many VS Code themes lack special highlighting of keywords. You can amend your theme by putting something like this in your `settings.json`:
 
 ```json
     "editor.tokenColorCustomizations": {
-        "textMateRules": [
-            {
-                "scope": [
-                    "constant.keyword.clojure"
-                ],
-                "settings": {
-                    "foreground": "#9cdcfeff"
+        "[Default Dark+]": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "constant.keyword.clojure"
+                    ],
+                    "settings": {
+                        "foreground": "#9cdcfeff"
+                    }
                 }
-            }
-        ]
-    }
+            ]
+        },
+    },
 ```
+
+Please update this with the settings you find you like for your theme.
 
 ## `(comment)` highlighting
 

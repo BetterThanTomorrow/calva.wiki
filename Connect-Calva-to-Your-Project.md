@@ -4,7 +4,7 @@ A.k.a Jack in
 
 This way Calva can make sure it is started with the dependencies needed for a working Clojure and/or ClojureScript session. This is often referred to as **Jack in** (because that is what it is called in CIDER).
 
-Jack-in supports both CLJ and for CLJS, and has built-in configurations for **Leiningen**, **Clojure CLI**, and **shadow-cljs** projects, as well as for the CLJS repl types: **Figwheel Main**, **lein-fiwgheel** (legacy Figwheel), and **shadow-cljs**. 
+Jack-in supports both CLJ and for CLJS, and has built-in configurations for **Leiningen**, **Clojure CLI**, and **shadow-cljs** projects, as well as for the CLJS repl types: **Figwheel Main**, **lein-fiwgheel** (legacy Figwheel), **shadow-cljs**, and Nashorn. 
 
 It works like so:
 
@@ -16,11 +16,23 @@ It works like so:
 
 When Jack-in starts it will depend on the project type, and whether ClojureScript is involved or not, and if it is, what kind of ClojureScript project, what will happen next. Calva will analyze the project files and will then give you prompts with selections based on what is found there.
 
-You will need some basic knowledge about the project and the project type terminologies to answer the prompts. We intend to make tutorials for some of the more common starter projects, but that's lacking so far.
+You will need some basic knowledge about the project and the project type terminologies to answer the prompts.
+
+There are ways to tell Calva the answers to these prompts beforehand, so that Jack-in can be a zero-prompting command. Read on.
+
+### Customising Jack-in
+
+The main mechanism for customizing your Jack-in, including automating menu selections, and custom CLJS REPL types is [[Custom Connect Sequences]].
+
+There are also these settings:
+* `calva.jackInEnv`: An object with environment variables that will be added to the environment of the Jack-in process.
+* `"calva.myCljAliases"`: An array of `deps.edn` aliases not found in the project file. Use this to launch your REPL using your user defined aliases.
+* `calva.myLeinProfiles`: An array of Leiningen profiles not found in `project.clj`. Use adding your user defined profiles to Jack-in launch of the REPL.
+* `calva.openBrowserWhenFigwheelStarted`: _For Legacy Figwheel only._ A boolean controlling if Calva should automatically launch your ClojureScript app, once it is compiled by Figwheel. Defaults to `true`.
 
 ### Troubleshooting
 
-There are currently some issues with Jack-in on Linux, that we yet haven't figured out. The workaround is to use the standalone connect instead. Even if that can be a bit tricky to get right...
+I'm sure there are troubles we should mention here...
 
 ## Connecting w/o Jack-in
 

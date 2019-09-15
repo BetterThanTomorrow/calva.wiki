@@ -1,4 +1,4 @@
-There are many ways to contribute. Test, make tutorials, cheer us on, etcetera. This document is so far about introcuding changes to Calva.
+There are many ways to contribute. Test, make tutorials, cheer us on, etcetera. This document is so far about introcuding changes to Calva. Please also see our [maintainer's documentation](https://github.com/BetterThanTomorrow/calva/blob/dev/doc/integration.md) about this.
 
 Calva is mostly TypeScript, but some things are written in ClojureScript. The cljs code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm library, that is then required from TypeScript.
 

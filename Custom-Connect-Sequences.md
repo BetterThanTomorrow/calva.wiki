@@ -32,7 +32,7 @@ A connect sequence configures the following:
   * `cljsLaunchBuilds`: The cljs builds to start/watch at Jack-in/comnnect.
   * `cljsDefaultBuild`: Which cljs build to acttach to at the initial connect.
 
-The [Calva built-in sequences](https://github.com/BetterThanTomorrow/calva/blob/b8022dc221cb2d36f591e740d356c2ece88a2568/calva/nrepl/connectSequence.ts) also uses this format, check them out to get a clearer picture of how these settings work.
+The [Calva built-in sequences](https://github.com/BetterThanTomorrow/calva/blob/master/calva/nrepl/connectSequence.ts) also uses this format, check them out to get a clearer picture of how these settings work.
 
 
 ### Examples

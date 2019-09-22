@@ -1,6 +1,6 @@
 There are many ways to contribute. Test, make tutorials, cheer us on, etcetera. This document is so far about introcuding changes to Calva. Please also see our [maintainer's documentation](https://github.com/BetterThanTomorrow/calva/blob/dev/doc/integration.md) about this.
 
-Calva is mostly TypeScript, but some things are written in ClojureScript. The cljs code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into an npm library, that is then required from TypeScript.
+Calva is mostly TypeScript, but some things are written in ClojureScript. The cljs code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into a `:node-library`, that is then required from TypeScript.
 
 ## The Setup:
 
@@ -13,14 +13,14 @@ Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calv
 
 The dev process looks like so:
 1. Run the build task **Watch TS source**.
-   1. Wait for it to compile the TypeScript code and start watching. (Only takes a second).
+   1. Wait for it to first build the `:node-library` and then, the TS code and start watching.
 1. Run the build task **Watch REPL Webview src**.
-   1. Wait for it build its stuff and start watching. (This also only takes a second).
+   1. Wait for it build its stuff and start watching.
 1. (Optional, if you want to play with the cljs part of Calva) **Jack in Calva to Calva itself**.
    1. Choose to connect to the `:calva-lib` cljs REPL.
    2. Wait for it to build and run the tests. (You'll see this happening in the *Terminal* spawned to run the Jack-in task.)
 1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with a cljs REPL server your Calva will connect to.)
-1. Hack away. The watch task will rebuild the extension really quickly.
+1. Hack away. The watch tasks will rebuild the extension really quickly.
    * You'll find the output from both build task in their respective vscode Terminal view, and for the cljs part in its Jack-in terminal.
    * *NB*: There are no automated tests for the TS code, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).
 1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
@@ -29,15 +29,15 @@ The dev process looks like so:
 
 Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**
 
-That said: **Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch.
+**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. And ”some other branch” is **never `master`**, which happens to be the default.
 
 Also:
 
 1. Please consider **filing an issue** for the thing you are fixing, wether it is a bug, a change to a feature, or a new feature. (Unless, of course, such an issue already exists.)
-1. If your PR is more than just fixing a type, have your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<short-feature-title>`.
+1. If your PR is more than just fixing a typo, have your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<short-feature-title>`.
 1. Update `CHANGELOG.md` under `[Unreleased]`. Link your entry to the issue you are fixing.
 1. In PR commit message, mention any issues you are addressing or fixing (maybe by, as per **1.**). Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable. (If you are not fixing the entire issue, say something like ”Addressing: #42”).
-   * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master.
+   * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master. GitHub is awesome with this, let's leverage!
 
 ## After Sending Pull Requests
 

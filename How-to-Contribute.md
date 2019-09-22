@@ -37,7 +37,7 @@ Also:
 1. If your PR is more than just fixing a type, have your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<short-feature-title>`.
 1. Update `CHANGELOG.md` under `[Unreleased]`. Link your entry to the issue you are fixing.
 1. In PR commit message, mention any issues you are addressing or fixing (maybe by, as per **1.**). Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable. (If you are not fixing the entire issue, say something like ”Addressing: #42”).
-  * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master.
+   * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master.
 
 ## After Sending Pull Requests
 

@@ -12,9 +12,9 @@ Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calv
 1. Open an integrated Terminal and `npm install`
 
 The dev process looks like so:
-1. Run the build task **Watch TS source**.
+1. While in VS Code, run build task (<kbd>⌘</kbd>+<kbd>⇧ Shift</kbd>+<kbd>B</kbd>) **Watch TS source**.
    1. Wait for it to first build the `:node-library` and then, the TS code and start watching.
-1. Run the build task **Watch REPL Webview src**.
+1. Run the build task (<kbd>⌘</kbd>+<kbd>⇧ Shift</kbd>+<kbd>B</kbd>) **Watch REPL Webview src**.
    1. Wait for it build its stuff and start watching.
 1. (Optional, if you want to play with the cljs part of Calva) **Jack in Calva to Calva itself**.
    1. Choose to connect to the `:calva-lib` cljs REPL.

@@ -12,13 +12,14 @@ Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calv
 1. Open an integrated Terminal and `npm install`
 
 The dev process looks like so:
-1. While in VS Code, run build task (<kbd>⌘</kbd>+<kbd>⇧ Shift</kbd>+<kbd>B</kbd>) **Watch TS source**.
-   1. Wait for it to first build the `:node-library` and then, the TS code and start watching.
-1. Run the build task (<kbd>⌘</kbd>+<kbd>⇧ Shift</kbd>+<kbd>B</kbd>) **Watch REPL Webview src**.
-   1. Wait for it build its stuff and start watching.
+1. From the VS Code Terminal menu, choose: **Run Build Task…**.
+   1. Wait for it to
+      1. Build the `:node-library` and run its tests
+      1. Build the TypeScript code
+      1. Start watching.
 1. (Optional, if you want to play with the cljs part of Calva) **Jack in Calva to Calva itself**.
    1. Choose to connect to the `:calva-lib` cljs REPL.
-   2. Wait for it to build and run the tests. (You'll see this happening in the *Terminal* spawned to run the Jack-in task.)
+   2. Wait for it to build and run the tests.
 1. Start the extension in debug mode (the Extension Host): `F5`. (This is the app with a cljs REPL server your Calva will connect to.)
 1. Hack away. The watch tasks will rebuild the extension really quickly.
    * You'll find the output from both build task in their respective vscode Terminal view, and for the cljs part in its Jack-in terminal.

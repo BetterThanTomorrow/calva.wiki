@@ -1,6 +1,7 @@
 To use this extension with REBL do the following.
 
-Clojure CLI
+## Clojure CLI
+
 1.  Add your aliases to your deps.edn file. Use the deps.edn file in the `~/.clojure` directory to enable alias reuse across multiple projects.
 
     * Add the REBL and nREBL aliases to your deps.edn file. Below is the configuration for REBL on openjdk 12
@@ -51,3 +52,10 @@ Clojure CLI
         ],
 
     ```
+## Leiningen
+
+TBD. If you know how to do it, please update this page.
+
+## shadow-cljs
+
+TBD. If you know how to do it, please update this page.

@@ -34,7 +34,7 @@ To use this extension with REBL do the following.
 
 2. Create a Calva custom connect sequence for your VSCode editor
 
-    * Read the [custom connect sequences](./"Custom-Connect-Sequence.md") wiki page if you haven't
+    * Read the [custom connect sequences](./"Custom-Connect-Sequences.md") wiki page if you haven't
     * Add the following to your vscode settings.json
     ```
     "calva.replConnectSequences": [

@@ -7,8 +7,8 @@ To use this extension with REBL do the following.
     * Add the REBL and nREBL aliases to your deps.edn file. Below is the configuration for REBL on openjdk 12
 
     ```
-    ;; REBL 12
-    :rebl-12
+    ;; REBL Base
+    :rebl
     {:extra-deps {org.clojure/core.async {:mvn/version "0.4.490"}
                     ;; deps for file datafication (0.9.149 or later)
                     org.clojure/data.csv {:mvn/version "0.1.4"}
@@ -16,8 +16,10 @@ To use this extension with REBL do the following.
                     org.yaml/snakeyaml {:mvn/version "1.23"}
                     com.cognitect/rebl
                     ;; adjust to match your install location
-                    {:local/root "/Users/ozimos/REBL/latest/REBL.jar"}
-                    org.openjfx/javafx-fxml     {:mvn/version "12.0.1"}
+                    {:local/root "/Users/ozimos/REBL/latest/REBL.jar"}}}
+    ;; REBL 12
+    :rebl-12
+    {:extra-deps {org.openjfx/javafx-fxml     {:mvn/version "12.0.1"}
                     org.openjfx/javafx-controls {:mvn/version "12.0.1"}
                     org.openjfx/javafx-graphics {:mvn/version "12.0.1"}
                     org.openjfx/javafx-media    {:mvn/version "12.0.1"}
@@ -27,7 +29,7 @@ To use this extension with REBL do the following.
 
     ;; nREBL
     :nrebl {:extra-deps {rickmoynihan/nrebl.middleware {:mvn/version "0.2.0"}}
-                :main-opts ["-m" "nrepl.cmdline" "--middleware" "[nrebl.middleware/wrap-nrebl]" "-I"]}      
+                :main-opts ["-e" "((requiring-resolve,'cognitect.rebl/ui))" "-m" "nrepl.cmdline" "--middleware" "[nrebl.middleware/wrap-nrebl]" "-I"]}      
     ```
 
     Check out the [REBL github page](https://github.com/cognitect-labs/REBL-distro)  for more info
@@ -41,9 +43,9 @@ To use this extension with REBL do the following.
             {
                 "name": "Rebl Connect",
                 "projectType": "Clojure CLI",
-                "afterCLJReplJackInCode": "(require 'cognitect.rebl) (cognitect.rebl/ui)",
                 "menuSelections": {
                     "cljAliases": [
+                        "rebl",
                         "rebl-12",
                         "nrebl"
                     ],

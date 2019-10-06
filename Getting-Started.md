@@ -34,14 +34,7 @@ See [[Using with WSL]]
 ## Other stuff
 
 ### Paredit & Parinfer
-Calva works nicely together with [Paredit](https://marketplace.visualstudio.com/items?itemName=cospaia.paredit-revived). Make sure you use the maintained version. We call it **Paredit Revived**.
 
-However, [Parinfer](https://marketplace.visualstudio.com/items?itemName=shaunlebron.vscode-parinfer) clashes with the auto adjustment of the indents feature. Therefore Calva provides a command for toggling the auto adjustment off and on (`ctrl+alt+v tab`), just like Parinfer has commands for enabling and disabling its assistance.
+Calva includes Paredit.
 
-Consider these settings for keeping auto adjust of indents on:
-```json
-    "parinfer.defaultMode": "disabled",
-    "calva.autoAdjustIndent": true,
-```
-
-Switch them around if you prefer to default to Parinfer on. We'll be looking for a solution to this problem.
+However, [Parinfer](https://marketplace.visualstudio.com/items?itemName=shaunlebron.vscode-parinfer) clashes with Calva's auto-indent.

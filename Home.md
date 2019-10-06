@@ -7,6 +7,7 @@ Always start with the project [README](https://github.com/BetterThanTomorrow/cal
 * [[Finding Calva Commands and Shortcuts]]
 * [[Code Evaluation Tips]]
 * [[Commands the Top 10]]
+* [[Customising Calva]]
 
 ## Contributing
 Interested in contributing? See [[How to Contribute]].

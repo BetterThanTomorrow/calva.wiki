@@ -1,6 +1,6 @@
 First thing first. Calva isn't working all that well together with the [VIM Extension](https://github.com/VSCodeVim/Vim). Expect it to be a bit painful.
 
-## No VIM mode for the REPL Window
+## No Vim mode for the REPL Window
 
 If you use the REPL window a lot, you will lack VIM mode there. This is not likely to be fixed anytime soon.
 
@@ -18,7 +18,31 @@ Calva binds **expand selection** to `ctrl+w`. This conflicts with the VIM Extens
 
 ### The `esc` key
 
-Calva binds the `esc` key to dismiss the display of inline results. This gets into conflict with any `vi` coding since `esc` then is used to go back to command mode. You can either fix Calva's default keybinding or the VIM extension. The latter is a bit trickier and is done like so:
+Calva binds the `esc` key to dismiss the display of inline results. This gets into conflict with any `vi` coding since `esc` then is used to go back to command mode. You can either fix Calva's default keybinding or the VIM extension. 
+
+#### Remap Calva's `clearInlineResults`
+
+- Open the Keyboard Shortcuts JSON file from the Command Palette
+- Disable `clearInlineResults` and remap the command e.g.
+
+```
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "escape",
+    "command": "-calva.clearInlineResults"
+  },
+  {
+    "key": "shift+escape",
+    "command": "calva.clearInlineResults",
+    "when": "editorTextFocus && !editorHasMultipleSelections && !editorReadOnly && !hasOtherSuggestions && !suggestWidgetVisible && editorLangId == 'clojure'"
+  },
+]
+``` 
+
+If you run into issues, refer to the commands in the default Keyboard Shortcuts JSON file.
+
+#### Remap Vim's Insert Mode
 
 Remap vim's insert mode keybinding to go into command mode by adding the following to your user settings:
 

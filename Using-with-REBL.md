@@ -29,7 +29,7 @@ To use this extension with REBL do the following.
 
     ;; nREBL
     :nrebl {:extra-deps {rickmoynihan/nrebl.middleware {:mvn/version "0.2.0"}}
-                :main-opts ["-e" "((requiring-resolve,'cognitect.rebl/ui))" "-m" "nrepl.cmdline" "--middleware" "[nrebl.middleware/wrap-nrebl]" "-I"]}      
+                :main-opts ["-m" "nrepl.cmdline" "--middleware" "[nrebl.middleware/wrap-nrebl,cider.nrepl/cider-middleware]"]}      
     ```
 
     Check out the [REBL github page](https://github.com/cognitect-labs/REBL-distro)  for more info
@@ -49,11 +49,35 @@ To use this extension with REBL do the following.
                         "rebl-12",
                         "nrebl"
                     ],
+                },
+                "afterCLJReplJackInCode": "((requiring-resolve 'cognitect.rebl/ui))"
+            }
+        ], 
+    ```
+
+3. Start the nREPL server by running the following command in your terminal `clj -A:rebl:rebl-12:nrebl -R:nrepl:cider-clj`.
+You can set the command as your default VSCode build task by adding it to your tasks.json
+    ```
+    {
+        // See https://go.microsoft.com/fwlink/?LinkId=733558
+        // for the documentation about the tasks.json format
+        "version": "2.0.0",
+        "tasks": [
+            {
+                "label": "Clojure REPL",
+                "type": "shell",
+                "command": "clj -A:rebl:rebl-12:nrebl -R:nrepl:cider-clj",
+                "group": {
+                    "kind": "build",
+                    "isDefault": true
                 }
             }
-        ],
-
+        ]
+    }
     ```
+
+4. Connect to the nREPL server. Confirm that the REBL app starts up and that the results for expressions evaluated in the Calva REPL are displayed in REBL
+
 ## Leiningen
 
 TBD. If you know how to do it, please update this page.

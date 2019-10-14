@@ -76,7 +76,7 @@ You can set the command as your default VSCode build task by adding it to your t
     }
     ```
 
-4. Connect to the nREPL server. Confirm that the REBL app starts up and that the results for expressions evaluated in the Calva REPL are displayed in REBL
+4. Connect to the [nREPL server](https://github.com/BetterThanTomorrow/calva/wiki/Connect-Calva-to-Your-Project#connecting-wo-jack-in). Confirm that the REBL app starts up and that the results for expressions evaluated in the Calva REPL are displayed in REBL
 
 ## Leiningen
 

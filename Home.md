@@ -6,4 +6,4 @@ This site is about how to _improve_ Calva. For information on how to _use_ it, p
 
 Interested in contributing? See [[How to Contribute]].
 
-Please consider visiting us [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) on the Cojurians Slack to have a chat with us.
+Please consider visiting [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) on the Cojurians Slack to have a chat with us.

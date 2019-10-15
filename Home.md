@@ -1,15 +1,9 @@
-Welcome to the Calva wiki!
+Welcome to the Calva Development wiki!
 
-## Getting Started with Calva
+This site is about how to _improve_ Calva. For information on how to _use_ it, please see the [user documentation](https://calva.readthedocs.io/)
 
-Always start with the project [README](https://github.com/BetterThanTomorrow/calva). Then here are a few more suggestions:
-* [[Connect Calva to Your Project]] a.k.a Jack-in.
-* [[Finding Calva Commands and Shortcuts]]
-* [[Code Evaluation Tips]]
-* [[Commands the Top 10]]
-* [[Customising Calva]]
+## Getting Started with Hacking on Calva
 
-## Contributing
 Interested in contributing? See [[How to Contribute]].
 
 Please consider visiting us [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) on the Cojurians Slack to have a chat with us.

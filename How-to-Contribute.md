@@ -59,32 +59,7 @@ We use [Circle-CI](https://circleci.com/) to automatically build any updates to 
 
 Again, see the [Pull Request Template](https://github.com/BetterThanTomorrow/calva/blob/dev/docs/pull_request_template.md) for more.
 
-
-## About Testing VSIX Packages
-
-A VSIX package is how VS Code extensions are packaged. It is a zip-file with the extension `.vsix` (e.g. you can examine the contents some with `unzip -l`).
-
-### Building a VSIX Package
-
-To build the Calva extension (assuming you have done `npm i`):
-
-```sh
-$ npx vsce package
-```
-
-This will compile all the things and leave a `Calva-<version>.vsix` file for you. `<version>` will be picked from `package.json`, which on `dev` (which you branched off your changes from, remember?) will be the currently released version + 1 `patch`. In order to play nicely along with VS Code's auto-update features, you probably want to add a prerelease suffix to that version, so that it reads `<version>-your-prerelease-suffix`.
-
-Please also note that a VSIX package will be built by [CircleCI](https://circleci.com), when you file a PR. You'll find a CI section at the end of the PR page on Github. There you'll see that one of the build steps is called **ci/circleci: build**. The _details_ link takes you to the job on CircleCI, and there you should find a tab labeled **Artifacts**. Download the `.vsix` file from there. (This file will always be suffixed as a prerelease).
-
-NB: _At a time of this writing you need to be logged in on CircleCI to see it. Either do that or opt-in for the **New Experience UI** that the page offers, because that version of the UI shows the artifacts tab regardless of if you are logged in or not._
-
-### Installing a VSIX Package
-
-To use your custom Calva VSIX package you open the **Extensions** pane in VS Code and locate the small meatballs menu at the top of the pane. It has the option: **Install from VSIX...**
-
-To start using the currently released Calva again use the settings gear menu on the Calva entry in the Extensions pane and choose **Install Another Version...**.
-
-VS Code adhers to [SemVer](https://semver.org) when it comes to extension versions. So if you have autoupdates on, which is nice, it will update to any released version with a `major.minor.patch` higher than the one you are currently using. And it will also update any `major.minor.patch-pre-release`, with the same, or higher, `major.minor.patch`. Good to keep in mind.
+See also: [[Testing VSIX Packages]]
 
 ## Just One More Thing
 

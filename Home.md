@@ -1,7 +1,7 @@
 
 **Welcome to the Calva Wiki!** This site is about how to _improve_ Calva. See [[How to Contribute]] for more on that. For information on how to _use_ Calva, please see the [user documentation](https://calva.readthedocs.io/).
 
-To make it clearer what is a good contribution to Calva, here follows a sort of declaration from Peter Strömberg, a.k.a @PEZ:
+To make it clearer what is a good contribution to Calva, here follows a sort of declaration from [Peter Strömberg, (@pez)](https://github.com/PEZ):
 
 # The Tao of Calva
 

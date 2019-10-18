@@ -49,7 +49,7 @@ Calva has two main assets it can leverage for being delightful to use: _Clojure_
 
 **Clojure is plain wonderful** and also has this totally awesome REPL thing. Wherever we can, Calva should use the REPL to make the editor spark and bring joy to the developer.
 
-**VS Code_ is a sweet development environment**, offering its power in a consistent way across languages. Even if Clojure is very special, most of Calva's features are surfaced in the ways that VS Code encourages. It makes for less to learn for the user, and most often also makes it easier to implement functionality.
+**VS Code is a sweet development environment**, offering its power in a consistent way across languages. Even if Clojure is very special, most of Calva's features are surfaced in the ways that VS Code encourages. It makes for less to learn for the user, and most often also makes it easier to implement functionality.
 
 ### Support Clojure Best Practices
 

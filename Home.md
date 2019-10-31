@@ -1,7 +1,7 @@
 
 **Welcome to the Calva Wiki!** This site is about how to _improve_ Calva. See [[How to Contribute]] for more on that. For information on how to _use_ Calva, please see the [user documentation](https://calva.readthedocs.io/).
 
-To make it clearer what is a good contribution to Calva, here follows a sort of declaration from [Peter Strömberg, (@pez)](https://github.com/PEZ):
+To make it clearer what is a good contribution to Calva, here follows a sort of declaration from [Peter Strömberg](https://github.com/PEZ), (@pez):
 
 # The Tao of Calva
 
@@ -89,6 +89,6 @@ Tying back to Stuart Halloway, I don't think he means that spartan needs to also
 
 On the Calva journey we will allow ourselves to change our minds about how things work. Calva is not a library. Its an interface between Clojure and human beings. Human beings can adapt. And they will need to enjoy adapting in order to enjoy Calva. 😄
 
-Lately we have been improving Calva pretty rapidly. It would be great to keep it up like that, but I think it is good to expect a more sustainable pace. By now it should be clear that you can expect Calva to keep evolving, keep being tended and maintained, and keep getting ever more enjoyable to use.
+By now it should be clear that you can expect Calva to keep evolving, keep being tended and maintained, and keep getting ever more enjoyable to use. Lately we have been improving Calva pretty rapidly. It would be great to keep it up like that, but I think it is good to expect a more humble and sustainable pace.
 
-Calva is still quite new. A bit like freshly distilled Calvados. It will need time in those oak barrels to develop its full bouquet of flavors. And time it is going to get.
+Calva is still quite new. A bit like freshly distilled Calvados. It will need time in those oak barrels to develop its full bouquet of flavors. And time is what we will give it. Our time, our creativity, and our passion.

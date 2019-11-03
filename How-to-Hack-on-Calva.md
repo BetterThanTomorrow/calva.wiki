@@ -11,7 +11,7 @@ Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calv
 
 The dev process looks like so:
 
-1. From the VS Code Terminal menu, choose: **Run Build Task…**.
+1. From the VS Code Terminal menu, choose: **Run Build Task…** (`ctrl+shift+b`).
    1. Wait for it to
       1. Build the `:node-library`, `:calva-lb`, and run its tests
       1. Build the TypeScript code

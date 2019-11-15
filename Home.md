@@ -35,7 +35,7 @@ To help the users to quickly focus on Clojure, we provide a package that is all-
 
 ### Productive Enough to Stick With
 
-I think VS Code brings inspiration also when it comes to following up its excellent _Getting Started_ story. You do not have to dig very deep under its surface to find that there is a lot more power to be unleashed. VS Code makes it easy to pick up more features as you get ready for it, and each little piece makes you more productive. To me, only VIM beats VS Code in this game.
+I think VS Code brings inspiration also when it comes to following up its excellent _Getting Started_ story. You do not have to dig very deep under its surface to find that there is a lot more power to be unleashed. VS Code makes it easy to pick up more features as you get ready for it, and each little piece makes you more productive. To me, only Vim beats VS Code in this game.
 
 Most often there should be no contradiction between **Easy to Start With** and **Productive**. Quite the contrary. This story is mainly about being feature complete with the most important tools. As beginners start to pick up the first few features, they should be rewarded with finding more productive tools when they go looking for them. The VS Code way is Calva's way.
 

@@ -71,7 +71,7 @@ Here Calva takes inspiration from many Clojure related projects, and perhaps mos
 
 So we are there. We listen. We respond. And we keep trying to improve Calva.
 
-I care deeply about the user experience, and I know the rest of the team does too. That is a major part of why they joined. When implementing a new feature, or changing a feature, Ux is always the first thing on my mind. To keep that direction I often start with the documentation of the feature. Reading the documentation before implementation reveals a lot about if the Ux design is within the ballpark or not.
+I care deeply about the user experience, and I know the rest of the team does too. That is a major part of why they joined. When implementing a new feature, or changing a feature, UX is always the first thing on my mind. To keep that direction I often start with the documentation of the feature. Reading the documentation before implementation reveals a lot about if the UX design is within the ballpark or not.
 
 We have limited time on our hands, though, and we must cut some corners. We can't afford to spend much time in Ux design. Rather we will use our UX intuition, iterate the documentation quickly, and be fast to get things out. Then we are responsive in tweaking those things, based on user feedback.
 

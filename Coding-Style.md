@@ -36,3 +36,6 @@ Use four spaces, not tabs.
 * Parenthesized constructs
   * Should have no surrounding whitespace.
   * A single space follows commas, colons, and semicolons
+
+## Files
+* Use `kebab-case` for file names.

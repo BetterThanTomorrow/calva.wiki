@@ -25,18 +25,40 @@ The dev process looks like so:
    * *NB*: There are no automated tests for the TS code, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).
 1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
 
+### Testing
+
+Calva has four bodies of automatic testing, all of which are run as part of the Calva CI pipeline:
+
+1. Unit tests for the ClojureScript library, `calva-lb`
+1. Unit tests for the TypeScript code.
+1. Unit tests for the Syntax grammar.
+1. Integration tests for the Calva extension.
+
+While developing, the `calva-lib` tests are run automatically as part of the watcher process. You only need to be concerned with the grammar tests if you are hacking on the grammar. We haven't written about how to run those, it involves using Atom, contact us and we'll show you.
+
+You can run the TS unit tests in (at least) two ways:
+
+1. From the command line: `npm run unit-test`.
+1. Using the [Mocha Test Explorer Extension](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-mocha-test-adapter).
+
+It is recommended you use both methods.
+
+Running the integration tests is done from the command line `npm run integration-test`. **However**, you need to not have VS Code running when you do it.
+
+For both the TS unit tests and the integration tests, the coverage is slim so far. Please consider helping the Calva project by adding to the suites.
+
 ## Before Sending Pull Requests
 
 Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**
 
-**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. And ”some other branch” is **never `master`**, which happens to be the default.
+**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. Also, ”some other branch” is **never** `master`, which happens to be the default.
 
 Also:
 
 1. Please consider **filing an issue** for the thing you are fixing, wether it is a bug, a change to a feature, or a new feature. (Unless, of course, such an issue already exists.)
 1. If your PR is more than just fixing a typo, have your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<short-feature-title>`.
 1. Update `CHANGELOG.md` under `[Unreleased]`. Link your entry to the issue you are fixing.
-1. In PR commit message, mention any issues you are addressing or fixing (maybe by, as per **1.**). Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable. (If you are not fixing the entire issue, say something like ”Addressing: #42”).
+1. In PR commit message, mention any issues you are addressing or fixing (maybe, as per **1.**). Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable. (If you are not fixing the entire issue, say something like ”Addressing: #42”).
    * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master. GitHub is awesome with this, let's leverage!
 
 Please also see:
@@ -54,8 +76,9 @@ We use [Circle-CI](https://circleci.com/) to automatically build any updates to 
 
 
 ## To Get Your PR Merged
-1. The Calva team will have to agree it fits the path Calva is travelling along.
-1. All tests must pass. Please add some basic unit tests if the code base it affects has unit tests. (Currently only the ClojureScript, and grammar parts.)
+1. The Calva team will have to agree it fits [[the path Calva is travelling along|Home#the-tao-of-calva]].
+1. All tests must pass. Please add some basic unit tests for the thing you are fixing.
+   * Since much of the code is not factored for testing, this can be a bit tricky, so we do not always demand it.
 1. Any changes to `README.md` are done (or, if you prefer we write it, communicated to us).
 1. The VSIX package is tested by you.
 

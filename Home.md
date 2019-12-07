@@ -73,7 +73,7 @@ So we are there. We listen. We respond. And we keep trying to improve Calva.
 
 I care deeply about the user experience, and I know the rest of the team does too. That is a major part of why they joined. When implementing a new feature, or changing a feature, UX is always the first thing on my mind. To keep that direction I often start with the documentation of the feature. Reading the documentation before implementation reveals a lot about if the UX design is within the ballpark or not.
 
-We have limited time on our hands, though, and we must cut some corners. We can't afford to spend much time in Ux design. Rather we will use our UX intuition, iterate the documentation quickly, and be fast to get things out. Then we are responsive in tweaking those things, based on user feedback.
+We have limited time on our hands, though, and we must cut some corners. We can't afford to spend much time in UX design. Rather we will use our UX intuition, iterate the documentation quickly, and be fast to get things out. Then we are responsive in tweaking those things, based on user feedback.
 
 A super major part of that is that Calva should be serving its users. That's why we treat feedback as a gift, listen intently, and use the feedback as a major ingredient in shaping Calva.
 

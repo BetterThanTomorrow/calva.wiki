@@ -1,11 +1,9 @@
 There are many ways to contribute. Two super obvious ways are:
 
-1. Provide PRs, see [[How to Hack on Calva]]
-2. Sponsor us:
-   * [Peter Strömberg's GitHub Sponsors Profile](https://github.com/sponsors/PEZ)
-   * ...
+* Provide PRs, see [[How to Hack on Calva]]
+* [Become a sponsor](https://github.com/sponsors/PEZ)
 
-And/or also:
+And/or:
 
 * Give us feedback, preferably via [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) at the Clojurians Slack
 * Cheer us on. (Same channel)

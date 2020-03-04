@@ -31,11 +31,14 @@ Calva has four bodies of automatic testing, all of which are run as part of the 
 
 1. Unit tests for the ClojureScript library, `calva-lb`
 1. Unit tests for the TypeScript code.
-1. Unit tests for the Syntax grammar.
 1. Integration tests for the Calva extension.
+1. Unit tests for the tmLanguage Syntax grammar.
 
+#### calva-lib
 While developing, the `calva-lib` tests are run automatically as part of the watcher process. You only need to be concerned with the grammar tests if you are hacking on the grammar. We haven't written about how to run those, it involves using Atom, contact us and we'll show you.
 
+
+#### TypsScript unit tests
 You can run the TS unit tests in (at least) two ways:
 
 1. From the command line: `npm run unit-test`.
@@ -43,9 +46,19 @@ You can run the TS unit tests in (at least) two ways:
 
 It is recommended you use both methods.
 
+The coverage is slim so far. Please consider helping the Calva project by adding test suites and adding to the existing ones.
+
+#### Integration tests
+
+These are just a stub right now. Please help in adding some meaningful tests.
+
 Running the integration tests is done from the command line `npm run integration-test`. **However**, you need to not have VS Code running when you do it.
 
-For both the TS unit tests and the integration tests, the coverage is slim so far. Please consider helping the Calva project by adding to the suites.
+#### Syntax grammar
+
+Calva has two sets of grammars.
+1. One is the tokeniation used for structural editing, navigation, rainbow parens, and various features in Calva. That is tested via the TS unit tests mentioned above.
+1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting. That one is tested using the Atom editor. If you are hacking on that, please holler at @pez on the Clojurians slack, and I will give you some starting points.
 
 ## Before Sending Pull Requests
 

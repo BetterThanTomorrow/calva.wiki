@@ -58,7 +58,16 @@ Running the integration tests is done from the command line `npm run integration
 
 Calva has two sets of grammars.
 1. One is the tokeniation used for structural editing, navigation, rainbow parens, and various features in Calva. That is tested via the TS unit tests mentioned above.
-1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting. That one is tested using the Atom editor. If you are hacking on that, please holler at @pez on the Clojurians slack, and I will give you some starting points.
+1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting. That one is tested using the Atom editor. See below.
+
+##### Updating the tmLanguge grammar
+
+1. Open the src/calva-fmt/atom-language-clojure directory in Atom.
+1. **Run Package Specs**
+1. Update the [grammar cson](https://github.com/BetterThanTomorrow/calva/blob/master/src/calva-fmt/atom-language-clojure/grammars/clojure.cson) (I do this in VS Code, because I love VS Code):
+1. In Atom, **Run Package Specs**
+
+You probably need to update the [specs](https://github.com/BetterThanTomorrow/calva/blob/dev/src/calva-fmt/atom-language-clojure/spec/clojure-spec.coffee) too, depending on the change.  Please don't hesitate to holler at @pez on the Clojurians slack.
 
 ## Before Sending Pull Requests
 

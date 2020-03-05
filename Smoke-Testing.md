@@ -13,7 +13,7 @@ NB: Rainbow parens sometimes fail to activate. Reload the window to try wake it.
 * Auto-indent (press `enter` at a strategic point in the file)
 
 ## Paredit works
-Paredit activation is currently glitchy, try switching focus back and forth from adn to the file to wake Paredit up.
+Paredit activation is currently glitchy, try switching focus back and forth from and to the file to wake Paredit up.
 
 ## Jack in works
 Use your favourite project. This is enough in most cases. But depending on the nature of your change, you might want to cover some different project types and combos:

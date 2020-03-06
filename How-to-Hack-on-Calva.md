@@ -58,17 +58,26 @@ Running the integration tests is done from the command line `npm run integration
 
 Calva has two sets of grammars.
 1. One is the tokeniation used for structural editing, navigation, rainbow parens, and various features in Calva. That is tested via the TS unit tests mentioned above.
-1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting. That one is tested using the Atom editor. See below.
+1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting. 
 
 ##### Updating the tmLanguge grammar
+
+The tmLanguage Clojure grammar originated in Atom and still needs Atom for the automated testing:
 
 1. Open the src/calva-fmt/atom-language-clojure directory in Atom.
 1. **Run Package Specs**
 1. Update the [grammar cson](https://github.com/BetterThanTomorrow/calva/blob/master/src/calva-fmt/atom-language-clojure/grammars/clojure.cson) (I do this in VS Code, because I love VS Code).
 1. In Atom, **Run Package Specs**
-1. From the root folder of the Calva repo run `npm run update-grammar`. This creates the `clojure.tmLanguage.json` file used by VS Code. More imprtantly: **This file should also be committed to the source repository.**
 
-You probably need to update the [specs](https://github.com/BetterThanTomorrow/calva/blob/dev/src/calva-fmt/atom-language-clojure/spec/clojure-spec.coffee) too, depending on the change. _Consider writing a test that catches if your change to the grammar would be removed._ Please don't hesitate to holler at @pez on the Clojurians slack.
+You probably need to update the [specs](https://github.com/BetterThanTomorrow/calva/blob/dev/src/calva-fmt/atom-language-clojure/spec/clojure-spec.coffee) too, depending on the change. _Consider writing a test that catches if your change to the grammar would be removed._
+
+For actually making the grammar work in VS Code, you need to convert the CSON grammar file to JSON:
+
+1. From the root folder of the Calva repo run `npm run update-grammar`. This creates the `clojure.tmLanguage.json` file used by VS Code.
+1. Restart the debug session to test the grammar in VS Code.
+1. Once you are satisfied that the grammar works: **This file should also be committed to the source repository.**
+
+Please don't hesitate to holler at @pez on the Clojurians slack.
 
 ## Before Sending Pull Requests
 

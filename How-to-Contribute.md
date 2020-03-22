@@ -5,7 +5,7 @@ There are many ways to contribute. Two super obvious ways are:
 
 And/or:
 
-* Give us feedback, preferably via [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) at the Clojurians Slack
+* Give us feedback, preferably via [#calva](https://clojurians.slack.com/messages/calva/) at the Clojurians Slack
 * Cheer us on. (Same channel)
 * Help us test things like reported issues, new features, etcetera. See [[Testing VSIX Packages]] and [[Smoke Testing]]
 * Make tutorials, write blog articles, spread the word

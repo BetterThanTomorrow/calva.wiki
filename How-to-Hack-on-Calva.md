@@ -2,7 +2,7 @@ Calva is mostly TypeScript, but some things are written in ClojureScript. The cl
 
 ## The Setup:
 
-Start by saying hello in [#calva-dev](https://clojurians.slack.com/messages/calva-dev/) at the Clojurians Slack. Then:
+Start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) at the Clojurians Slack. Then:
 
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
 1. **Checkout the `dev` branch**. This is where all Calva development happens.
@@ -58,7 +58,7 @@ Running the integration tests is done from the command line `npm run integration
 
 Calva has two sets of grammars.
 1. One is the tokeniation used for structural editing, navigation, rainbow parens, and various features in Calva. That is tested via the TS unit tests mentioned above.
-1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting. 
+1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting.
 
 ##### Updating the tmLanguge grammar
 
@@ -100,7 +100,7 @@ Please also see:
 
 ## After Sending Pull Requests
 
-When you have issued your pull request, it is best to ping us about it to catch our attention. The [#calva-dev channel](https://clojurians.slack.com/messages/calva-dev/) of the Clojurians Slack is a good place for this ping, mention `@pez`, `@cfhse` and `@ksthen` even.
+When you have issued your pull request, it is best to ping us about it to catch our attention. The [#calva channel](https://clojurians.slack.com/messages/calva/) of the Clojurians Slack is a good place for this ping, mention `@pez`, `@cfhse` and `@ksthen` even.
 
 We will try to get back to you quickly with our assessment of wether this PR fits the Calva path. Depending on the nature of the change it might need some discussion.
 

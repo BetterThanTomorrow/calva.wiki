@@ -10,7 +10,11 @@ $ npx vsce package
 
 This will compile all the things and leave a `Calva-<version>.vsix` file for you. `<version>` will be picked from `package.json`, which on `dev` (which you branched off your changes from, remember?) will be the currently released version + 1 `patch`. In order to play nicely along with VS Code's auto-update features, you probably want to add a prerelease suffix to that version, so that it reads `<version>-your-prerelease-suffix`.
 
+### CircleCI builds
+
 Please also note that a VSIX package will be built by [CircleCI](https://circleci.com), when you file a PR. You'll find a CI section at the end of the PR page on Github. There you'll see that one of the build steps is called **ci/circleci: build**. The _details_ link takes you to the job on CircleCI, and there you should find a tab labeled **Artifacts**. Download the `.vsix` file from there. (This file will always be suffixed as a prerelease).
+
+#### CircleCI not showing the Artifacts tab
 
 NB: _At a time of this writing you need to be logged in on CircleCI to see it. Either log in or do this:
 

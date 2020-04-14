@@ -1,5 +1,7 @@
 These style conventions are inspired by the [VS Code Development Guidelines](https://github.com/microsoft/vscode/wiki/Coding-Guidelines), as well as the [TypeScript Team's Guidelines](https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines).
 
+Aside from the below guidelines, for other style concerns, generally following the [Airbnb JavaScript style guide](https://github.com/airbnb/javascript) is ideal.
+
 PRs with fixes of the code to adhere to these guidelines are welcome.
 
 ## Indentation

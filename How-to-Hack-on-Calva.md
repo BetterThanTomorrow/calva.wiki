@@ -79,6 +79,32 @@ For actually making the grammar work in VS Code, you need to convert the CSON gr
 
 Please don't hesitate to holler at @pez on the Clojurians slack.
 
+## Editing Documentation
+
+The Calva source for the Calva documentation, located at [calva.io](https://calva.io), is in the `docs/site` directory. It's built using [MkDocs](https://www.mkdocs.org) + [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and is hosted by GitHub Pages.
+
+### Install Dependencies
+
+1. Install MkDocs + Material. From the Calva directory, run:
+
+   ```sh
+   pip install -r requirements.txt
+   ```
+
+   (Or your preferred method from https://squidfunk.github.io/mkdocs-material/getting-started/)
+
+   If you get an error with the pip install method above, you may have an older version of python. If you install python 3.7 and run the following command, it should work:
+
+    ```sh
+    python3.7 -m pip install -r requirements.txt
+    ```
+
+2. Run the MkDocs server:
+
+   ```sh
+   mkdocs serve
+   ```
+
 ## Before Sending Pull Requests
 
 Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**

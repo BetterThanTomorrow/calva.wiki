@@ -105,6 +105,14 @@ The Calva source for the Calva documentation, located at [calva.io](https://calv
    mkdocs serve
    ```
 
+3. Visit http://localhost:8000
+
+4. Edit docs. It's all Markdown. When you save, the changes will be reloaded in the browser.
+
+Note: The MkDocs Markdown is a bit pickier than GitHub's, so make sure to use four indents, put an empty line before bulleted lists, and so on. The VS Code extension markdownlint helps with following the appropriate style. _And make sure to check the results at your local site._
+
+Currently there is no CI, so once it looks fine at your local site, file the PR.
+
 ## Before Sending Pull Requests
 
 Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**

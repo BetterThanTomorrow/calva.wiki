@@ -83,8 +83,6 @@ Please don't hesitate to holler at @pez on the Clojurians slack.
 
 The Calva source for the Calva documentation, located at [calva.io](https://calva.io), is in the `docs/site` directory. It's built using [MkDocs](https://www.mkdocs.org) + [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and is hosted by GitHub Pages.
 
-### Install Dependencies
-
 1. Install MkDocs + Material. From the Calva directory, run:
 
    ```sh
@@ -108,6 +106,12 @@ The Calva source for the Calva documentation, located at [calva.io](https://calv
 3. Visit http://localhost:8000
 
 4. Edit docs. It's all Markdown. When you save, the changes will be reloaded in the browser.
+
+5. Publish changes:
+
+   ```sh
+   npm run deploy-docs
+   ```
 
 Note: The MkDocs Markdown is a bit pickier than GitHub's, so make sure to use four indents, put an empty line before bulleted lists, and so on. The VS Code extension markdownlint helps with following the appropriate style. _And make sure to check the results at your local site._
 

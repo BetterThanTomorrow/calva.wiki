@@ -5,9 +5,15 @@ Aside from the below guidelines, for other style concerns, generally following t
 PRs with fixes of the code to adhere to these guidelines are welcome.
 
 ## Indentation
+
 Use four spaces, not tabs.
 
+## Statements
+
+End each statement with a semicolon.
+
 ## Names
+
 * Use PascalCase for `type` names
 * Use PascalCase for `enum` values
 * Use camelCase for `function` and `method` names
@@ -19,6 +25,7 @@ Use four spaces, not tabs.
 
 ## Variables
 * If a variable is not going to be changed, make it immutable with `const`
+* Declare each variable on a line of it's own and as separate statements (i.e. do not chain declarations using commas).
 
 ## Comments
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`

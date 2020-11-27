@@ -22,7 +22,6 @@ The dev process looks like so:
 1. Start the extension in debug mode (the Extension Host): `F5`.
 1. Hack away. The watch tasks will rebuild the extension really quickly.
    * You'll find the output from the build task in the vscode Terminal view, and for the cljs part in its Jack-in terminal.
-   * *NB*: There are no automated tests for the TS code, mainly because I don't know how to do it. Please consider setting that up to collect gold stars in heaven (as we say in Sweden).
 1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
 
 ### Testing

@@ -7,7 +7,7 @@ To make it clearer what is a good contribution to Calva, here follows a sort of 
 
 [Calva](https://en.wikipedia.org/wiki/Calvados), the spirit, gains much of its taste and color from the Cider it is distilled from, and the oak it is matured in. I started to wonder what it is that shapes [Calva](https://github.com/BetterThanTomorrow/calva), the [VS Code](https://code.visualstudio.com) Clojure Extension. I should know, being the master distiller. Poking at the question some, I find that I have some answers.
 
-Please read the following to learn what Calva is, and, to some extent, is not, about. To get an idea about which path Calva is following, where we are headed with the project, and how you can contribute to the journey.
+Please read the following to learn what Calva is, and, to some extent, is not, about. Read it to get an idea about which path Calva is following, where we are headed with the project, and how you can contribute to the journey.
 
 ## Why Calva?
 
@@ -39,8 +39,6 @@ I think VS Code brings inspiration also when it comes to following up its excell
 
 Most often there should be no contradiction between **Easy to Start With** and **Productive**. Quite the contrary. This story is mainly about being feature complete with the most important tools. As beginners start to pick up the first few features, they should be rewarded with finding more productive tools when they go looking for them. The VS Code way is Calva's way.
 
-So far, Calva user's do not enjoy feature completeness. One glaring hole is refactoring support. And debugging code using Calva is not rich enough, if I put it that way.
-
 ### Pleasant and Enjoyable
 
 Enjoyable starts with that Calva shouldn't be an experience full of pains. I think Calva is living up to this first bar of enjoyability, but it is also a fact that Calva today is sometimes being described as having ”rough edges”. This bothers me to no end. I strive to reach the point where people stop saying that!
@@ -53,7 +51,7 @@ Calva has two main assets it can leverage for being delightful to use: _Clojure_
 
 ### Support Clojure Best Practices
 
-Mainly, I think Stuart Halloway is right about the REPL being best used from inside the files you are editing rather than from the prompt. It doesn't mean that Calva's REPL window should be neglected, but efforts should be directed such as that the file editor REPL is our first way to improve the experience. Expect the Calva REPL window to get much less ”in your face”, than it is today, as the editor REPL gets stronger.
+Mainly, I think Stuart Halloway is right about the REPL being best used from inside the files you are editing rather than from the prompt. It doesn't mean that Calva's REPL window should be neglected, but efforts should be directed such that the file editor REPL is our first way to improve the experience. Expect the Calva REPL window to get much less ”in your face”, than it is today, as the editor REPL gets stronger.
 
 Halloway also gives me some peace of mind with his reasoning of [keeping a _spartan_ setup](https://overcast.fm/+R1c1DEy7Y). Calva does not need to pack every feature imaginable. If we can get the right features in place, in the right way, the mission is accomplished.
 
@@ -71,11 +69,11 @@ Here Calva takes inspiration from many Clojure related projects, and perhaps mos
 
 So we are there. We listen. We respond. And we keep trying to improve Calva.
 
-I care deeply about the user experience, and I know the rest of the team does too. That is a major part of why they joined. When implementing a new feature, or changing a feature, UX is always the first thing on my mind. To keep that direction I often start with the documentation of the feature. Reading the documentation before implementation reveals a lot about if the UX design is within the ballpark or not.
+I care deeply about the user experience, and I know the rest of the team does too. That is a major part of why they joined. When implementing a new feature, or changing a feature, Ux is always the first thing on my mind. To keep that direction I often start with the documentation of the feature. Reading the documentation before implementation reveals a lot about if the Ux design is within the ballpark or not.
 
-We have limited time on our hands, though, and we must cut some corners. We can't afford to spend much time in UX design. Rather we will use our UX intuition, iterate the documentation quickly, and be fast to get things out. Then we are responsive in tweaking those things, based on user feedback. This also has impact on general quality at times. We only can do so much QA, and it happens that some releases of Calva cause disruptions in people's workflow because of things we haven't thought of, or not found during our testing. Again, we try to be attentive to feedback and quick to fix. Apologies in advance for any inconveniences caused!
+We have limited time on our hands, however, and we must cut some corners. We can't afford to spend very much time in Ux design. Rather we will use our Ux intuition, iterate the documentation quickly, and be fast to get things out. Then we are responsive in tweaking those things, based on user feedback. This also has impact on general quality at times. We only can do so much QA, and it happens that some releases of Calva cause disruptions in people's workflow because of things we haven't thought of, or not found during our testing. Again, we try to be attentive to feedback and quick to fix. Apologies in advance for any inconveniences caused!
 
-A super major part of that is that Calva should be serving its users. That's why we treat feedback as a gift, listen intently, and use the feedback as a major ingredient in shaping Calva.
+A super major part of our love for Ux is that Calva should be serving its users. That's why we treat feedback as a gift, listen intently, and use the feedback as a major ingredient in shaping Calva.
 
 Calva develops from user feedback in more direct ways as well. It is quite astonishing how many people have decided to improve on it by hacking it to do some small or big thing differently. That's great! We should make sure Calva is super easy to [contribute](https://github.com/BetterThanTomorrow/calva/wiki/How-to-Contribute) to. 
 
@@ -85,7 +83,7 @@ However, Calva can't be what everyone wants it to be, that would make it useless
 
 ## The Road Ahead
 
-Tying back to Stuart Halloway, I don't think he means that spartan needs to also mean poor. The products he helps to bring to the market tell another story. VS Code and Clojure brought together has the capacity to create something very rich and luxurious. And I want Calva to tap into that potential.
+Tying back to Stuart Halloway, I don't think he means that spartan needs to also mean poor. The products he helps to bring to the market tell another story. VS Code and Clojure brought together has the capacity to create something amazingly rich and luxurious. And I want Calva to tap into that potential.
 
 On the Calva journey we will allow ourselves to change our minds about how things work. Calva is not a library. Its an interface between Clojure and human beings. Human beings can adapt. And they will need to enjoy adapting in order to enjoy Calva. 😄
 

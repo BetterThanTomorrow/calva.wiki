@@ -22,7 +22,7 @@ NB: _At a time of this writing you need to be logged in on CircleCI to see it. E
 
 ## Installing a VSIX Package
 
-To use your custom Calva VSIX package you open the **Extensions** pane in VS Code and locate the small meatballs menu at the top of the pane. It has the option: **Install from VSIX...**. Make sure the file extension is .vsix and not .zip. If you downloaded the VSIX file from CircleCI, you may need to change the extension from .zip to .vsix.
+To use your custom Calva VSIX package you open the **Extensions** pane in VS Code and locate the small meatballs menu at the top of the pane. It has the option: **Install from VSIX...**. If you downloaded the VSIX file from CircleCI, you may need to change the extension from `.zip` to `.vsix` so VS Code can install it.
 
 To start using the currently released Calva again use the settings gear menu on the Calva entry in the Extensions pane and choose **Install Another Version...**.
 

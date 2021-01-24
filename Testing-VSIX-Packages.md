@@ -12,7 +12,7 @@ This will compile all the things and leave a `Calva-<version>.vsix` file for you
 
 ### CircleCI builds
 
-Please also note that a VSIX package will be built by [CircleCI](https://circleci.com), when you file a PR. You'll find a CI section at the end of the PR page on Github. There you'll see that one of the build steps is called **ci/circleci: build**. The _details_ link takes you to the job on CircleCI, and there you should find a tab labeled **Artifacts**. Download the `.vsix` file from there. (This file will always be suffixed as a prerelease).
+Please also note that a VSIX package will be built by [CircleCI](https://circleci.com), when you file a PR. You'll find a CI section at the end of the PR page on Github. There you'll see that one of the build steps is called **ci/circleci: build**. The _details_ link takes you to the job on CircleCI, and there you should find a tab labeled **Artifacts**. Download the `.vsix` file from there. (This file will always be suffixed as a prerelease). The file may download as a `.zip` file, and if so, change the file extension to `.vsix` so it can be installed in VS Code.
 
 #### CircleCI not showing the Artifacts tab
 

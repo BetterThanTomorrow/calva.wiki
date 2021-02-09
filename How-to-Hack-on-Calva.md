@@ -20,7 +20,6 @@ The dev process looks like so:
    1. Run jack-in and select to start the `:calva-lib` build
    1. **Wait until you see "Build completed" in the terminal for the shadow-cljs build** (see [related issue](https://github.com/BetterThanTomorrow/calva/issues/1027))
    1. After the build is completed, choose to connect to the `:calva-lib` cljs REPL.
-   1. Wait for it to build and run the tests.
 1. Start the extension in debug mode (the Extension Host): `F5`.
 1. Hack away. The watch tasks will rebuild the extension really quickly.
    * You'll find the output from the build task in the vscode Terminal view, and for the cljs part in its Jack-in terminal.

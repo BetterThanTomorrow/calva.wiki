@@ -18,12 +18,17 @@ The dev process looks like so:
       1. Start watching.
 1. (Optional, if you want to play with the cljs part of Calva) **Jack in Calva to Calva itself**.
    1. Run jack-in and select to start the `:calva-lib` build
-   1. **Wait until you see "Build completed" in the terminal for the shadow-cljs build** (see [related issue](https://github.com/BetterThanTomorrow/calva/issues/1027))
+   1. **Wait until you see "Build completed" in the terminal for the shadow-cljs build** (see below and [related issue](https://github.com/BetterThanTomorrow/calva/issues/1027))
    1. After the build is completed, choose to connect to the `:calva-lib` cljs REPL.
 1. Start the extension in debug mode (the Extension Host): `F5`.
 1. Hack away. The watch tasks will rebuild the extension really quickly.
    * You'll find the output from the build task in the vscode Terminal view, and for the cljs part in its Jack-in terminal.
 1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
+
+About waiting for the build to complete.
+
+> Currently when jacking into Calva, when you start the `:calva-lib` build then also select the same build to connect to before the terminal shows that the shadow build completed, then open the extension host, things to not work, like evaluation.
+> If you wait for the build to show completed in the terminal before selecting `:calva-lib` to connect to in the prompt, then open the extension host, things work as expected.
 
 ### Testing
 

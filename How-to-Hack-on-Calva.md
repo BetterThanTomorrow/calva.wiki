@@ -27,7 +27,7 @@ The dev process looks like so:
 
 About waiting for the build to complete.
 
-> Currently when jacking into Calva, when you start the `:calva-lib` build then also select the same build to connect to before the terminal shows that the shadow build completed, then open the extension host, things to not work, like evaluation.
+> Currently when jacking into Calva, when you start the `:calva-lib` build then also select the same build to connect to before the terminal shows that the shadow build completed, then open the extension host, things do not work, like evaluation.
 > If you wait for the build to show completed in the terminal before selecting `:calva-lib` to connect to in the prompt, then open the extension host, things work as expected.
 
 ### Testing

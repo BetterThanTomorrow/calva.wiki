@@ -78,9 +78,8 @@ You probably need to update the [specs](https://github.com/BetterThanTomorrow/ca
 
 For actually making the grammar work in VS Code, you need to convert the CSON grammar file to JSON:
 
-1. From the root folder of the Calva repo run `npm run update-grammar`. This creates the `clojure.tmLanguage.json` file used by VS Code.
+1. From the root folder of the Calva repo run `npm run update-grammar`. This updates the `clojure.tmLanguage.json` file used by VS Code.
 1. Restart the debug session to test the grammar in VS Code.
-1. Once you are satisfied that the grammar works: **This file should also be committed to the source repository.**
 
 Please don't hesitate to holler at @pez on the Clojurians slack.
 

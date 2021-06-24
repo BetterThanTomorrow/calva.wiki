@@ -123,12 +123,12 @@ Feel invited to send us a PR just as a way to get feedback. You don't need to wa
 
 Also:
 
-1. Please strongly consider **filing an issue** for the thing you are fixing, wether it is a bug, a change to a feature, or a new feature. (Unless, of course, such an issue already exists.)
+1. Please strongly consider **filing an issue** for the thing you are fixing, whether it is a bug, a change to a feature, or a new feature. (Unless, of course, such an issue already exists.)
 1. If your PR is more than just fixing a typo, have your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<short-feature-title>`.
 1. Update `CHANGELOG.md` under `[Unreleased]`. Link your entry to the issue you are fixing.
 1. In PR commit message, mention any issues you are addressing or fixing (maybe, as per **1.**). Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable. (If you are not fixing the entire issue, say something like ”Addressing: #42”).
    * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master. GitHub is awesome with this, let's leverage!
-1. Keep the changes focused on the thing you are adding/fixing. This will make it smoother for us to consider wether the changes should be merged or not. If you see room for refactoring and code style changes and such (there is plenty of this), you are welcome to suggest these changes in separate PR.
+1. Keep the changes focused on the thing you are adding/fixing. This will make it smoother for us to consider whether the changes should be merged or not. If you see room for refactoring and code style changes and such (there is plenty of this), you are welcome to suggest these changes in separate PR.
 
 Please also see:
 
@@ -139,7 +139,7 @@ Please also see:
 
 When you have issued your pull request, it is best to ping us about it to catch our attention. The [#calva channel](https://clojurians.slack.com/messages/calva/) of the Clojurians Slack is a good place for this ping, mention `@pez`, `@cfhse` and `@ksthen` even.
 
-We will try to get back to you quickly with our assessment of wether this PR fits the Calva path. Depending on the nature of the change it might need some discussion.
+We will try to get back to you quickly with our assessment of whether this PR fits the Calva path. Depending on the nature of the change it might need some discussion.
 
 We use [Circle-CI](https://circleci.com/) to automatically build any updates to a PR. It will run the automated tests and give you feedback on the PR page on Github. It will also build a VSIX package for you. _Every time you have pushed updates to the PR, please download it and smoke test it some._ Our release process relies on that the VSIX packages are sanity checked along the development process. See [[Testing VSIX Packages]].
 

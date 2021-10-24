@@ -44,7 +44,11 @@ Code that does not integrate with VS Code can also be explorered from unit-tests
 
 See below for more on testing.
 
-**NB**: If you are looking for ways to contribute to Calva, here is an area where you can make a huge difference: All too much of the TypeScript code is unnecessarily integrated with VS Code (imports `vscode` or operate on input that relies on `vscode`). Extracting such code out to modules that can be unit tested, and setting up some first unit tests, is a super opportunity to help the Calva project. Some of the code can and should be moved over to the ClojureScript library. The major deciding factor here is wether the code uses any `TokenCursor` facilities, either directly or by proxy. We haven't found a way to work with the `TokenCursor` from ClojureScript yet. (That's not to say there isn't a way, of course.)
+**NB**: A great _Contribute to Calva_ opportunity.
+
+> If you are looking for ways to contribute to Calva, here is an area where you can make a huge difference: All too much of the TypeScript code is unnecessarily integrated with VS Code (imports `vscode` or operate on input that relies on `vscode`). Extracting such code out to modules that can be unit tested, and setting up some first unit tests, is a super opportunity to help the Calva project.
+>
+> Some of the code can and should be moved over to the ClojureScript library. The major deciding factor here is wether the code uses any `TokenCursor` facilities, either directly or by proxy. We haven't found a good way to work with the `TokenCursor` from ClojureScript yet. (That's not to say there isn't a way, of course.)
 
 ### Testing
 

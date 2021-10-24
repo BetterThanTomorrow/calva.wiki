@@ -49,7 +49,7 @@ Depending on what parts of Calva you are working with, the debug options look di
 * **TypeScript**: Use the debugger and the debug console. So, when you have started the extension in debug mode as per above, you go back to the Calva code base and place debug breakpoints which you then trigger in the debugged instance. Note that you have three types of breakpoints at your disposal, and you can also mix them somewhat. Logpoints are a bit like Clojure's `tap>`.
 * **ClojureScript**: Here you have full _Interactive Programming_ powers. Evaluate a function to change its behaviour, use shadow-cljs hot-reload, `tap>` values out to the shadow-cljs inspector, inspect values flowing through the functions using inline `def`s (see [this video](https://www.youtube.com/watch?v=4UvT0yqBDw8) for an example of this technique), or whatever is your favorite trick.
 
-Code that does not integrate with VS Code can also be explorered from unit-tests:
+Code that does not integrate with VS Code can also be explored from unit-tests:
 
 * **TypesScript** - `src/extension-test/unit` - Use the [Mocha TestExplorer](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-mocha-test-adapter) to get a super nice UI for this.)
 * **ClojureScript** - `src/cljs-lib/test/calva` - These tests run automatically every time you save a file. You can of course also run them using any Interactive Programming tricks you fancy.

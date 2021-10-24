@@ -1,4 +1,4 @@
-Calva is mostly TypeScript, but some things are written in ClojureScript. The cljs code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into a `:node-library`, that is then required from TypeScript.
+Calva is a TypeScript project. Some things are written in ClojureScript. The ClojureScript code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into a `:node-library`, which is required from the TypeScript code.
 
 ## The Setup:
 
@@ -29,6 +29,22 @@ About waiting for the build to complete.
 
 > Currently when jacking into Calva, when you start the `:calva-lib` build then also select the same build to connect to before the terminal shows that the shadow build completed, then open the extension host, things do not work, like evaluation.
 > If you wait for the build to show completed in the terminal before selecting `:calva-lib` to connect to in the prompt, then open the extension host, things work as expected.
+
+### Debugging
+
+Depending on what parts of Calva you are working with, the debug options look differently. Generally:
+
+* **TypeScript**: Use the debugger and the debug console. So, when you have started the extension in debug mode as per above, you go back to the Calva code base and place debug breakpoints which you then trigger in the debugged instance. Note that you have three types of breakpoints at your disposal, and you can also mix them somewhat. Logpoints are a bit like Clojure's `tap>`.
+* **ClojureScript**: Here you have full _Interactive Programming_ powers. Evaluate a function to change its behaviour, use shadow-cljs hot-reload, `tap>` values out to the shadow-cljs inspector, inspect values flowing through the functions using inline `def`s (see [this video](https://www.youtube.com/watch?v=4UvT0yqBDw8) for an example of this technique), or whatever is your favorite trick.
+
+Code that does not integrate with VS Code can also be explorered from unit-tests:
+
+* **TypesScript** - `src/extension-test/unit` - Use the [Mocha TestExplorer](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-mocha-test-adapter) to get a super nice UI for this.)
+* **ClojureScript** - `src/cljs-lib/test/calva` - These tests run automatically every time you save a file. You can of course also run them using any Interactive Programming tricks you fancy.
+
+See below for more on testing.
+
+**NB**: If you are looking for ways to contribute to Calva, here is an area where you can make a huge difference: All too much of the TypeScript code is unnecessarily integrated with VS Code (imports `vscode` or operate on input that relies on `vscode`). Extracting such code out to modules that can be unit tested, and setting up some first unit tests, is a super opportunity to help the Calva project. Some of the code can and should be moved over to the ClojureScript library. The major deciding factor here is wether the code uses any `TokenCursor` facilities, either directly or by proxy. We haven't found a way to work with the `TokenCursor` from ClojureScript yet. (That's not to say there isn't a way, of course.)
 
 ### Testing
 

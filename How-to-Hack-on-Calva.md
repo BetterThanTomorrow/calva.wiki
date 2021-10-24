@@ -25,10 +25,22 @@ The dev process looks like so:
    * You'll find the output from the build task in the vscode Terminal view, and for the cljs part in its Jack-in terminal.
 1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
 
-About waiting for the build to complete.
+About waiting for the build to complete:
 
 > Currently when jacking into Calva, when you start the `:calva-lib` build then also select the same build to connect to before the terminal shows that the shadow build completed, then open the extension host, things do not work, like evaluation.
 > If you wait for the build to show completed in the terminal before selecting `:calva-lib` to connect to in the prompt, then open the extension host, things work as expected.
+
+### Tips
+
+Some (one, at the moment) tips to make Calva hacking as smooth as possible.
+
+#### Save time using the Copy Jack-in command
+
+When working with the TypeScript code, you are back in the land where developers haven't yet discovered _Interactive Programming_. It is a cycle of **recompiling**, **restarting**, **retesting** over and over again. With VS Code and Calva **recompile** and **restart** are quick, but **restarting** can be prolonged if you need to also start the REPL of the project you use for **retesting**.
+
+You can save quite a lot of time using the **Copy Jack-in command line** command together with **Calva Connect to a Running REPL** in the session where you run the development version of Calva. Then you don't need to wait for the REPL to start when you have restarted the debug extension host.
+
+Note: _You can still run the copied jack-in command line in the VS Code integrated terminal. VS Code will keep any terminal sessions during such reloads._
 
 ### Debugging
 

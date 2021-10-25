@@ -182,7 +182,7 @@ We use [Circle-CI](https://circleci.com/) to automatically build any updates to 
 1. Any changes to `README.md` are done (or, if you prefer we write it, communicated to us).
 1. The VSIX package is tested by you.
 
-Again, see the [Pull Request Template](https://github.com/BetterThanTomorrow/calva/blob/dev/docs/pull_request_template.md) for more.
+Again, see the [Pull Request Template](https://github.com/BetterThanTomorrow/calva/blob/published/docs/PULL_REQUEST_TEMPLATE.md) for more.
 
 See also: [[Testing VSIX Packages]]
 

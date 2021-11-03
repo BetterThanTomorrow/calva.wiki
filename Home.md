@@ -2,6 +2,6 @@
 
 Please read: [[How to Contribute]]
 
-To make it clearer what is a good contribution to Calva, I (@PEZ) wrotes some sort of declaration: [The Tao of Calva](https://calva.io/tao)
+To make it clearer what is a good contribution to Calva, I (@PEZ) wrote some sort of declaration: [The Tao of Calva](https://calva.io/tao)
 
 

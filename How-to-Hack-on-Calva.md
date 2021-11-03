@@ -49,7 +49,7 @@ Depending on what parts of Calva you are working with, the debug options look di
 * **TypeScript**: Use the debugger and the debug console. So, when you have started the extension in debug mode as per above, you go back to the Calva code base and place debug breakpoints which you then trigger in the debugged instance. Note that you have three types of breakpoints at your disposal, and you can also mix them somewhat. Logpoints are a bit like Clojure's `tap>`.
 * **ClojureScript**: Here you have full _Interactive Programming_ powers. Evaluate a function to change its behaviour, use shadow-cljs hot-reload, `tap>` values out to the shadow-cljs inspector, inspect values flowing through the functions using inline `def`s (see [this video](https://www.youtube.com/watch?v=4UvT0yqBDw8) for an example of this technique), or whatever is your favorite trick.
 
-Code that does not integrate with VS Code can also be explorered from unit-tests:
+Code that does not integrate with VS Code can also be explored from unit-tests:
 
 * **TypesScript** - `src/extension-test/unit` - Use the [Mocha TestExplorer](https://marketplace.visualstudio.com/items?itemName=hbenl.vscode-mocha-test-adapter) to get a super nice UI for this.)
 * **ClojureScript** - `src/cljs-lib/test/calva` - These tests run automatically every time you save a file. You can of course also run them using any Interactive Programming tricks you fancy.
@@ -178,12 +178,11 @@ Please also see:
 
 ## After Sending Pull Requests
 
-When you have issued your pull request, it is best to ping us about it to catch our attention. The [#calva channel](https://clojurians.slack.com/messages/calva/) of the Clojurians Slack is a good place for this ping, mention `@pez`, `@cfhse` and `@ksthen` even.
+When you have issued your pull request, it is best to ping us about it to catch our attention. The [#calva channel](https://clojurians.slack.com/messages/calva/) of the Clojurians Slack is a good place for this ping. Mention `@pez` and `@bringe`.
 
 We will try to get back to you quickly with our assessment of whether this PR fits the Calva path. Depending on the nature of the change it might need some discussion.
 
 We use [Circle-CI](https://circleci.com/) to automatically build any updates to a PR. It will run the automated tests and give you feedback on the PR page on Github. It will also build a VSIX package for you. _Every time you have pushed updates to the PR, please download it and smoke test it some._ Our release process relies on that the VSIX packages are sanity checked along the development process. See [[Testing VSIX Packages]].
-
 
 ## To Get Your PR Merged
 1. The Calva team will have to agree it fits [[the path Calva is travelling along|Home#the-tao-of-calva]].
@@ -192,7 +191,7 @@ We use [Circle-CI](https://circleci.com/) to automatically build any updates to 
 1. Any changes to `README.md` are done (or, if you prefer we write it, communicated to us).
 1. The VSIX package is tested by you.
 
-Again, see the [Pull Request Template](https://github.com/BetterThanTomorrow/calva/blob/dev/docs/pull_request_template.md) for more.
+Again, see the [Pull Request Template](https://github.com/BetterThanTomorrow/calva/blob/published/docs/PULL_REQUEST_TEMPLATE.md) for more.
 
 See also: [[Testing VSIX Packages]]
 

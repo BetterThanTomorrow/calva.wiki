@@ -119,7 +119,7 @@ Please don't hesitate to holler at @pez on the Clojurians slack.
 
 The Calva source for the Calva documentation, located at [calva.io](https://calva.io), is in the `docs/site` directory. It's built using [MkDocs](https://www.mkdocs.org) + [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and is hosted by GitHub Pages.
 
-If you're making changes to the docs that are not associated with code changes, make the changes on the `master` branch. If you're making doc changes associated with code changes, make them on the branch that contains the code changes.
+If you're making changes to the docs that are not associated with code changes, make the changes on the `published` branch. If you're making doc changes associated with code changes, make them on the branch that contains the code changes.
 
 1. Install MkDocs + Material. From the Calva directory, run:
 

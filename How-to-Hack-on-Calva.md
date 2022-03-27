@@ -134,16 +134,7 @@ If you're making changes to the docs that are not associated with code changes, 
     ```sh
     python3.7 -m pip install -r requirements.txt
     ```
-1. Edit `mkdocs.yml` and comment out the `plugins:` section:
-    ```yaml
-    #plugins:
-    #  - social:
-    #      cards: !ENV [MKDOCS_SOCIAL_CARDS, false]
-    #      cards_color:
-    #        fill: "#db9550"
-    #        text: "#fafafa"
-    ```
-    **Remember not to commit this change!** It is temporary, while the *Material for MkDocs* maintainer is providing some solution. (Sorry, long story. 😄) 
+
 1. Run the MkDocs server:
 
    ```sh
@@ -152,7 +143,7 @@ If you're making changes to the docs that are not associated with code changes, 
 
 1. Visit http://localhost:8000
 
-1. Edit docs. It's all Markdown. When you save, the changes will be reloaded in the browser.
+1. Edit docs. It's all Markdown (with [MkDocs-materials](https://squidfunk.github.io/mkdocs-material/reference/) add-ons). When you save, the changes will be reloaded in the browser.
 
 Note: The MkDocs Markdown is a bit pickier than GitHub's, so make sure to use four indents, put an empty line before bulleted lists, and so on. The VS Code extension markdownlint helps with following the appropriate style. _And make sure to check the results at your local site._
 

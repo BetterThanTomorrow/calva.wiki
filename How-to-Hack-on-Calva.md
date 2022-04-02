@@ -4,6 +4,8 @@ Calva is a TypeScript project. Some things are written in ClojureScript. The Clo
 
 Start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) at the Clojurians Slack. Then:
 
+1. Install Mocha Test Explorer Extension
+1. Install Prettier Extension
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
 1. **Checkout the `dev` branch**. This is where all Calva development happens.
 1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
@@ -12,29 +14,30 @@ Start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) 
 The dev process looks like so:
 
 1. From the VS Code Terminal menu, choose: **Run Build Task…** (`ctrl+shift+b`).
-   1. Wait for it to
-      1. Build the `:node-library`, `:calva-lib`, and run its tests
-      1. Build the TypeScript code
-      1. Start watching.
-1. (Optional, if you want to play with the cljs part of Calva) **Jack in Calva to Calva itself**.
-   1. Run jack-in and select to start the `:calva-lib` build
-   1. **Wait until you see "Build completed" in the terminal for the shadow-cljs build** (see below and [related issue](https://github.com/BetterThanTomorrow/calva/issues/1027))
-   1. After the build is completed, choose to connect to the `:calva-lib` cljs REPL.
-1. Start the extension in debug mode (the Extension Host): `F5`.
-1. Hack away. The watch tasks will rebuild the extension really quickly.
-   * You'll find the output from the build task in the vscode Terminal view, and for the cljs part in its Jack-in terminal.
-1. Restart the extension host when you have new TS code to test (cljs code will hot-reload, just as you are used to).
+1. Wait for it to
+   1. Build the `:node-library`, `:calva-lib`, and run its tests
+   1. Build the TypeScript code
+   1. Start these watchers:
+      1. Prettier Format watcher - formats the TypeScript code when save a file
+      1. shadow-cljs watcher - watches `:calva-lib` and `:test`, and will rerun tests on save of a Calva ClojureScript file
+      1. TypeScript watcher - this will recompile on save of a Calva TypeScript file
+      1. TypeScript Tests watcher - this will run the TypeScript test suite on save of any TypeScript or ClojureScript file
+      1. ESLint watcher - this will lint the TypeScript files
+1. When all watchers are stable - Start the extension in debug mode (the Extension Host): `F5`.
+1. Back in the Calva window, connect the REPL, choosing the `calva` project root and then the `Calva` project type, accepting the host and port to connect to.
 
-About waiting for the build to complete:
+It will look something like so:
 
-> Currently when jacking into Calva, when you start the `:calva-lib` build then also select the same build to connect to before the terminal shows that the shadow build completed, then open the extension host, things do not work, like evaluation.
-> If you wait for the build to show completed in the terminal before selecting `:calva-lib` to connect to in the prompt, then open the extension host, things work as expected.
+<img width="1801" alt="image" src="https://user-images.githubusercontent.com/30010/161379670-b2206e17-d83e-4cd1-9fcf-0b1aedea8638.png">
+
+Happy Calva Hacking! Restart the extension host when you have new TypeScript code to test (ClojureScript code will hot-reload, just as you are used to).
+
 
 ### Tips
 
 Some (one, at the moment) tips to make Calva hacking as smooth as possible.
 
-#### Save time using the Copy Jack-in command
+#### Save time using the **Copy Jack-in command line** command
 
 When working with the TypeScript code, you are back in the land where developers haven't yet discovered _Interactive Programming_. It is a cycle of **recompiling**, **restarting**, **retesting** over and over again. With VS Code and Calva **recompile** and **restart** are quick, but **restarting** can be prolonged if you need to also start the REPL of the project you use for **retesting**.
 

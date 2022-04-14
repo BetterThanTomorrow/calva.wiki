@@ -24,7 +24,6 @@ The dev process looks like so:
       1. TypeScript Tests watcher - this will run the TypeScript test suite on save of any TypeScript or ClojureScript file
       1. ESLint watcher - this will lint the TypeScript files
 1. When all watchers are stable (look at the terminals) - Start the extension in debug mode (the Extension Host): `F5`.
-   1. Install the `onchange` package if you are prompted to do so (check the "Calva Watch TS Format" terminal). 
 1. Back in the Calva window, connect the REPL, choosing the `calva` project root and then the `Calva` project type, accepting the host and port to connect to.
 
 It will look something like so:

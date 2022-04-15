@@ -1,4 +1,4 @@
-Calva is a TypeScript project. Some things are written in ClojureScript. The ClojureScript code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into a `:node-library`, which is required from the TypeScript code.
+Calva is a TypeScript project. Some things are written in ClojureScript. The ClojureScript code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into a node-js library, which is required from the TypeScript code.
 
 ## The Setup:
 
@@ -15,7 +15,7 @@ The dev process looks like so:
 
 1. From the VS Code Terminal menu, choose: **Run Build Task…** (`ctrl+shift+b`).
 1. Wait for it to
-   1. Build the `:node-library`, `:calva-lib`, and run its tests
+   1. Build `:calva-lib`, and run its tests
    1. Build the TypeScript code
    1. Start these watchers:
       1. Prettier Format watcher - formats the TypeScript code when save a file

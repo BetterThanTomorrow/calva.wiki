@@ -154,7 +154,7 @@ Note: The MkDocs Markdown is a bit pickier than GitHub's, so make sure to use fo
 
 Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**
 
-**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. Also, ”some other branch” is **never** `published`, which happens to be the default.
+**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. Also, ”some other branch” is **never** `published`, which is the default branch, unless your changes are only to documentation.
 
 Also:
 

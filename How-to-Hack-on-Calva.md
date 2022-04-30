@@ -106,7 +106,7 @@ The tmLanguage Clojure grammar originated in Atom and still needs Atom for the a
 
 1. Open the src/calva-fmt/atom-language-clojure directory in Atom.
 1. **Run Package Specs**
-1. Update the [grammar cson](https://github.com/BetterThanTomorrow/calva/blob/master/src/calva-fmt/atom-language-clojure/grammars/clojure.cson) (I do this in VS Code, because I love VS Code).
+1. Update the [grammar cson](https://github.com/BetterThanTomorrow/calva/blob/published/src/calva-fmt/atom-language-clojure/grammars/clojure.cson) (I do this in VS Code, because I love VS Code).
 1. In Atom, **Run Package Specs**
 
 You probably need to update the [specs](https://github.com/BetterThanTomorrow/calva/blob/dev/src/calva-fmt/atom-language-clojure/spec/clojure-spec.coffee) too, depending on the change. _Consider writing a test that catches if your change to the grammar would be removed._

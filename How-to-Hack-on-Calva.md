@@ -154,7 +154,7 @@ Note: The MkDocs Markdown is a bit pickier than GitHub's, so make sure to use fo
 
 Feel invited to send us a PR just as a way to get feedback. You don't need to wait until your code works or the change is completed. **Work in progress is totally PR-able.**
 
-**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. Also, ”some other branch” is **never** `master`, which happens to be the default.
+**Make sure you are directing the pull request at the `dev` branch**, unless you have reasons to target some other branch. Also, ”some other branch” is **never** `published`, which happens to be the default.
 
 Also:
 
@@ -162,7 +162,7 @@ Also:
 1. If your PR is more than just fixing a typo, have your work in a feature branch. Since most PRs will be of a work-in-progress nature, you are welcome to follow our convention of naming our feature branches `wip/<short-feature-title>`.
 1. Update `CHANGELOG.md` under `[Unreleased]`. Link your entry to the issue you are fixing.
 1. In PR commit message, mention any issues you are addressing or fixing (maybe, as per **1.**). Use the [fixes/closes syntax](https://help.github.com/en/articles/closing-issues-using-keywords), if applicable. (If you are not fixing the entire issue, say something like ”Addressing: #42”).
-   * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto master. GitHub is awesome with this, let's leverage!
+   * This will make people looking at that issue see that there is work being done, where it is carried out, and what is being changed. Also using the ”Fixes” syntax will make GitHub automatically close the issue, linking the commit that did it, when the commit is merged onto `published`. GitHub is awesome with this, let's leverage it!
 1. Keep the changes focused on the thing you are adding/fixing. This will make it smoother for us to consider whether the changes should be merged or not. If you see room for refactoring and code style changes and such (there is plenty of this), you are welcome to suggest these changes in separate PR.
 
 Please also see:

@@ -13,7 +13,7 @@ Start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) 
 
 The dev process looks like so:
 
-1. From the VS Code Terminal menu, choose: **Run Build Task…** (`ctrl+shift+b`).
+1. From the VS Code Terminal menu, choose: **Run Build Task…** (`CTRL`+`Shift`+`B`).
 1. Wait for it to
    1. Build `:calva-lib`, and run its tests
    1. Build the TypeScript code
@@ -23,8 +23,8 @@ The dev process looks like so:
       1. TypeScript watcher - this will recompile on save of a Calva TypeScript file
       1. TypeScript Tests watcher - this will run the TypeScript test suite on save of any TypeScript or ClojureScript file
       1. ESLint watcher - this will lint the TypeScript files
-1. When all watchers are stable (look at the terminals) - Start the extension in debug mode (the Extension Host): `F5`.
-1. Back in the Calva window, connect the REPL, choosing the `calva` project root and then the `Calva` project type, accepting the host and port to connect to.
+1. When all watchers are stable (look at the terminals) start the extension in debug mode by selecting menu option Run > Start Debugging (`F5`). This will open a second VS Code window where your modified Calva runs.
+1. Back in the first VS Code window run the command "Calva: Connect to a running REPL in your project", choosing the `calva` project root and then the `Calva` project type, accepting the host and port to connect to.
 
 It will look something like so:
 

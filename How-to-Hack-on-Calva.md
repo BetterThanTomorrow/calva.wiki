@@ -72,11 +72,15 @@ Calva has four bodies of automatic testing, all of which are run as part of the 
 1. Unit tests for the ClojureScript library, `calva-lb`
 1. Unit tests for the TypeScript code.
 1. Integration tests for the Calva extension.
-1. Unit tests for the tmLanguage Syntax grammar.
+1. Unit tests for the TMLanguage Syntax grammar.
 
 #### calva-lib
-While developing, the `calva-lib` tests are run automatically as part of the watcher process. You only need to be concerned with the grammar tests if you are hacking on the grammar. We haven't written about how to run those, it involves using Atom, contact us and we'll show you.
 
+The `calva-lib` tests are run automatically as part of the watcher processes. 
+
+#### TMLanguage grammar
+
+You only need to be concerned with the [TMLanguage grammar](https://macromates.com/manual/en/language_grammars) tests if you are hacking on this grammar. We haven't written about how to run those, it involves using Atom, contact us and we'll show you.
 
 #### TypsScript unit tests
 You can run the TS unit tests in (at least) two ways:

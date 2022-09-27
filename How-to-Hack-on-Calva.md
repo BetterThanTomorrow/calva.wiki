@@ -78,10 +78,6 @@ Calva has four bodies of automatic testing, all of which are run as part of the 
 
 The `calva-lib` tests are run automatically as part of the watcher processes. 
 
-#### TMLanguage grammar
-
-You only need to be concerned with the [TMLanguage grammar](https://macromates.com/manual/en/language_grammars) tests if you are hacking on this grammar. We haven't written about how to run those, it involves using Atom, contact us and we'll show you.
-
 #### TypsScript unit tests
 You can run the TS unit tests in (at least) two ways:
 
@@ -94,7 +90,7 @@ The coverage is slim so far. Please consider helping the Calva project by adding
 
 #### Integration tests
 
-These are just a stub right now. Please help in adding some meaningful tests.
+These do not provide the coverage they could provide. Please help in adding some meaningful tests.
 
 Running the integration tests is done from the command line `npm run integration-test`. **However**, you need to not have VS Code running when you do it.
 
@@ -102,7 +98,7 @@ Running the integration tests is done from the command line `npm run integration
 
 Calva has two sets of grammars.
 1. One is the tokeniation used for structural editing, navigation, rainbow parens, and various features in Calva. That is tested via the TS unit tests mentioned above.
-1. The other grammar is the tmLanguage file that VS Code uses for basic syntax highlighting.
+1. The other grammar is the [tmLanguage]((https://macromates.com/manual/en/language_grammars) file that VS Code uses for basic syntax highlighting.
 
 ##### Updating the tmLanguge grammar
 

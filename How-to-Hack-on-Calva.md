@@ -1,1 +1,1 @@
-Run-Calva-in-Development-Mode.md
+This page has been renamed/moved to [[Run Calva in Development Mode]]

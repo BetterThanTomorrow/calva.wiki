@@ -1,6 +1,6 @@
 There are many ways to contribute. Two super obvious ways are:
 
-* Provide PRs, see [[How to Hack on Calva]]
+* Provide PRs, see [[Run Calva in Development Mode]]
 * Become a sponsor
   * [Peter Strömberg's sponsor profile](https://github.com/sponsors/PEZ)
   * [Brandon Ringe's sponsor profile](https://github.com/sponsors/bpringe)

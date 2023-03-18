@@ -8,7 +8,7 @@ Start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) 
 1. Install Prettier Extension
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
 1. **Checkout the `dev` branch**. This is where all Calva development happens.
-1. Open the project root directory in VS Code. (You are using VS Code and Calva, right?)
+1. Open the project root directory in VS Code.
 1. Open an integrated Terminal and `npm install`
 
 The dev process looks like so:
@@ -32,16 +32,15 @@ It will look something like so:
 
 Happy Calva Hacking! Restart the extension host when you have new TypeScript code to test (ClojureScript code will hot-reload, just as you are used to).
 
+### deps.clj Uncommited Changes
 
-### Tips
+Calva bundles deps.clj.jar and also automatically downloads any new versions at Calva startup. So when you run Calva in development mode, and a new version is detected, your local git repository will get uncommitted changes of the jar and of the version file. You can either ignore this, and just avoid committing the files, or you can file a PR which bumps the deps.clj version. Check the CHANGELOG.md file for earlier such updates to see what you should put in the `[Unreleased]` section.
 
-Some (one, at the moment) tips to make Calva hacking as smooth as possible.
-
-#### Save time using the **Copy Jack-in command line** command
+### Save time with Calva Connect Sequences
 
 When working with the TypeScript code, you are back in the land where developers haven't yet discovered _Interactive Programming_. It is a cycle of **recompiling**, **restarting**, **retesting** over and over again. With VS Code and Calva **recompile** and **restart** are quick, but **restarting** can be prolonged if you need to also start the REPL of the project you use for **retesting**.
 
-You can save quite a lot of time using the **Copy Jack-in command line** command together with **Calva Connect to a Running REPL** in the session where you run the development version of Calva. Then you don't need to wait for the REPL to start when you have restarted the debug extension host.
+You can save quite a lot of time using the **Copy Jack-in command line** command together with **Calva Connect to a Running REPL** in the session where you run the development version of Calva. Then you don't need to wait for the REPL to start when you have restarted the debug extension host. Use a [Calva Connect Sequence](https://calva.io/connect-sequences/), including the `autoSelectForConnect` feature to make the reconnection fully automatic.
 
 Note: _You can still run the copied jack-in command line in the VS Code integrated terminal. VS Code will keep any terminal sessions during such reloads._
 
@@ -62,16 +61,17 @@ See below for more on testing.
 **NB**: A great _Contribute to Calva_ opportunity.
 
 > If you are looking for ways to contribute to Calva, here is an area where you can make a huge difference: All too much of the TypeScript code is unnecessarily integrated with VS Code (imports `vscode` or operate on input that relies on `vscode`). Extracting such code out to modules that can be unit tested, and setting up some first unit tests, is a super opportunity to help the Calva project.
->
-> Some of the code can and should be moved over to the ClojureScript library. The major deciding factor here is wether the code uses any `TokenCursor` facilities, either directly or by proxy. We haven't found a good way to work with the `TokenCursor` from ClojureScript yet. (That's not to say there isn't a way, of course.)
+
+> Our integration and e2e testing has saved us many times from shipping bugs. But it has also missed a lot of cases, because we have very low coverage. Please help with increasing this coverage! 🙏 ❤️ 
 
 ### Testing
 
-Calva has four bodies of automatic testing, all of which are run as part of the Calva CI pipeline:
+Calva has five bodies of automatic testing, all of which are run as part of the Calva CI pipeline:
 
 1. Unit tests for the ClojureScript library, `calva-lb`
 1. Unit tests for the TypeScript code.
 1. Integration tests for the Calva extension.
+1. End to End tests for the Calva extension (utilizing [Joyride]([joyride](https://github.com/BetterThanTomorrow/joyride)))
 1. Unit tests for the TMLanguage Syntax grammar.
 
 #### calva-lib
@@ -93,6 +93,10 @@ The coverage is slim so far. Please consider helping the Calva project by adding
 These do not provide the coverage they could provide. Please help in adding some meaningful tests.
 
 Running the integration tests is done from the command line `npm run integration-test`. **However**, you need to not have VS Code running when you do it.
+
+#### End 2 end tests
+
+These tests the Calva extension from ”outside”, starting it and firing commands at it. (Just one command so far, please help in increasing the coverage. The test runner can test both a built VSIX and the code on the file system.
 
 #### Syntax grammar
 

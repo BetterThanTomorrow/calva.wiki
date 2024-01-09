@@ -1,18 +1,25 @@
 Calva is a TypeScript project. Some things are written in ClojureScript. The ClojureScript code is compiled by [`shadow-cljs`](http://shadow-cljs.org) into a node-js library, which is required from the TypeScript code.
 
-## The Setup:
 
-Start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) at the Clojurians Slack. Then:
+Please start by saying hello in [#calva](https://clojurians.slack.com/messages/calva/) at the Clojurians Slack.
+
+## Prerequisites
+
+* VS Code
+* Node.js
+* Java
+* The CLojure CLI, see [Install Clojure](https://clojure.org/guides/install_clojure), although if you are a Windows user the better option may be to install deps.exe from [deps.clj by @borkdude](https://github.com/borkdude/deps.clj) and rename it to `clojure.exe`, placing it somewhere on your system **Path**.
+
+## The Setup
 
 1. Install Mocha Test Explorer Extension
 1. Install Prettier Extension
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
 1. **Checkout the `dev` branch**. This is where all Calva development happens.
+
+## The dev process:
+
 1. Open the project root directory in VS Code.
-1. Open an integrated Terminal and `npm install`
-
-The dev process looks like so:
-
 1. From the VS Code Terminal menu, choose: **Run Build Task…** (`CTRL`+`Shift`+`B`).
 1. Wait for it to
    1. Build `:calva-lib`, and run its tests

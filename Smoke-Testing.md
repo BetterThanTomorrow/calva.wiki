@@ -8,7 +8,7 @@ You will see this in the **Calva says** output channel.
 ## Syntax highlighting works
 NB: Rainbow parens sometimes fail to activate. Reload the window to try wake it.
 
-## Formattimng works
+## Formatting works
 * Formatting current form (press `tab` at a strategic point in the file)
 * Auto-indent (press `enter` at a strategic point in the file)
 
@@ -22,7 +22,6 @@ Use your favourite project. This is enough in most cases. But depending on the n
 * shadow-cljs
 * Figwheel Main
 * Figwheel Legacy
-* shadow-cljs
 * Nashorn
 * Custom Jack-in/Connect sequences
 
@@ -38,7 +37,7 @@ You can test this on a project you have jacked in to.
 * Peek definition (ctrl/cmd while hovering)
 * Go to definition (ctrl/cmd click symbol)
 * Evaluate some code
-* Evaluate some coee with pprint toggled on and off
+* Evaluate some code with pprint toggled on and off
 
 ## Be Creative
 And please help keeping this page updated with things you think it is important to do in a smoke test.

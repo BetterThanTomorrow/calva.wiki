@@ -14,6 +14,7 @@ Please start by saying hello in [#calva](https://clojurians.slack.com/messages/c
 
 1. Install Mocha Test Explorer Extension
 1. Install Prettier Extension
+1. Install Joyride Extension (the docs task uses it to connect the docs REPL)
 1. Clone your fork of https://github.com/BetterThanTomorrow/calva
 1. **Checkout the `dev` branch**. This is where all Calva development happens.
 
@@ -26,12 +27,13 @@ Please start by saying hello in [#calva](https://clojurians.slack.com/messages/c
    1. Build the TypeScript code
    1. Start these watchers:
       1. Prettier Format watcher - formats the TypeScript code when save a file
-      1. shadow-cljs watcher - watches `:calva-lib` and `:test`, and will rerun tests on save of a Calva ClojureScript file
+      1. shadow-cljs watcher - the build task connects Calva to this REPL with the `Calva` connect sequence, which starts watching `:calva-lib`, `:repl-output-ui`, and `:test`, and will rerun tests on save of a Calva ClojureScript file
       1. TypeScript watcher - this will recompile on save of a Calva TypeScript file
       1. TypeScript Tests watcher - this will run the TypeScript test suite on save of any TypeScript or ClojureScript file
       1. ESLint watcher - this will lint the TypeScript files
+1. The build task also starts the **Calva Docs** task, in its own terminal group. It serves the documentation at http://localhost:8765 and connects Calva to the docs builder's REPL. See [Editing Documentation](#editing-documentation).
 1. When all watchers are stable (look at the terminals) start the extension in debug mode by selecting menu option Run > Start Debugging (`F5`). This will open a second VS Code window where your modified Calva runs.
-1. Back in the first VS Code window run the command "Calva: Connect to a running REPL in your project", choosing the `calva` project root and then the `Calva` project type, accepting the host and port to connect to.
+1. If the Calva REPL got disconnected, connect it again from the first VS Code window with the command "Calva: Connect to a running REPL in your project", choosing the `Calva` connect sequence.
 
 It will look something like so:
 
@@ -131,35 +133,31 @@ Please don't hesitate to holler at @pez on the Clojurians slack.
 
 ## Editing Documentation
 
-The Calva source for the Calva documentation, located at [calva.io](https://calva.io), is in the `docs/site` directory. It's built using [MkDocs](https://www.mkdocs.org) + [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) and is hosted by GitHub Pages.
+The Calva source for the Calva documentation, located at [calva.io](https://calva.io), is in the `docs/site` directory. A small Clojure program in the `docs-builder` directory builds it into a static site, which is hosted by GitHub Pages.
 
 If you're making changes to the docs that are not associated with code changes, make the changes in a branch based on the `published` branch. If you're making doc changes associated with code changes, make them on the branch that contains the code changes.
 
-1. Install MkDocs + Material. From the Calva directory, run:
+1. Start the docs server. The build task starts it for you, as the **Calva Docs** task. You can also run that task by itself, from the VS Code Terminal menu: **Run Task…** → **Calva Docs**. The task starts the docs builder with an nREPL server, and connects Calva to it as the `docs` REPL session.
+
+   Outside VS Code, from the Calva directory, run:
 
    ```sh
-   pip install -r requirements.txt
+   npm run watch-docs
    ```
 
-   (Or your preferred method from https://squidfunk.github.io/mkdocs-material/getting-started/)
+1. Visit http://localhost:8765
 
-   If you get an error with the pip install method above, you may have an older version of python. If you install python 3.7 and run the following command, it should work:
+1. Edit docs. It's all Markdown, plus admonitions (`!!!` and `???`) and content tabs (`===`). The body of an admonition or a tab is indented four spaces. When you save, the site is rebuilt and the browser reloads.
 
-    ```sh
-    python3.7 -m pip install -r requirements.txt
-    ```
+The builder checks for problems a reader would run into: links to pages that are not in the site navigation, links to headings that don't exist, and admonitions or tabs it can't read. The **Calva Watch Docs** terminal lists them after each build. The production build fails on them. To run that build yourself, from the `docs-builder` directory:
 
-1. Run the MkDocs server:
+```sh
+clojure -M:build
+```
 
-   ```sh
-   mkdocs serve
-   ```
+_And make sure to check the results at your local site._
 
-1. Visit http://localhost:8000
-
-1. Edit docs. It's all Markdown (with [MkDocs-materials](https://squidfunk.github.io/mkdocs-material/reference/) add-ons). When you save, the changes will be reloaded in the browser.
-
-Note: The MkDocs Markdown is a bit pickier than GitHub's, so make sure to use four indents, put an empty line before bulleted lists, and so on. The VS Code extension markdownlint helps with following the appropriate style. _And make sure to check the results at your local site._
+To work on the builder itself, use the `docs` REPL session. When you save a file in `docs-builder/src`, the builder reloads and rebuilds the site.
 
 ## Before Sending Pull Requests
 

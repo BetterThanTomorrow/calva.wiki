@@ -31,7 +31,7 @@ Please start by saying hello in [#calva](https://clojurians.slack.com/messages/c
       1. TypeScript watcher - this will recompile on save of a Calva TypeScript file
       1. TypeScript Tests watcher - this will run the TypeScript test suite on save of any TypeScript or ClojureScript file
       1. ESLint watcher - this will lint the TypeScript files
-1. The build task also starts the **Calva Docs** task, in its own terminal group. It serves the documentation at http://localhost:8765 and connects Calva to the docs builder's REPL. See [Editing Documentation](#editing-documentation).
+1. The build task also starts the **Calva Docs** task, in its own terminal group. It serves the documentation at http://127.0.0.1:8484 and connects Calva to the docs builder's REPL. See [Editing Documentation](#editing-documentation).
 1. When all watchers are stable (look at the terminals) start the extension in debug mode by selecting menu option Run > Start Debugging (`F5`). This will open a second VS Code window where your modified Calva runs.
 1. If the Calva REPL got disconnected, connect it again from the first VS Code window with the command "Calva: Connect to a running REPL in your project", choosing the `Calva` connect sequence.
 
@@ -145,7 +145,7 @@ If you're making changes to the docs that are not associated with code changes, 
    npm run watch-docs
    ```
 
-1. Visit http://localhost:8765
+1. Visit http://127.0.0.1:8484
 
 1. Edit docs. It's all Markdown, plus admonitions (`!!!` and `???`) and content tabs (`===`). The body of an admonition or a tab is indented four spaces. When you save, the site is rebuilt and the browser reloads.
 
